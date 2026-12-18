@@ -1,0 +1,26 @@
+deal_id,target_name,company_number,companies_house_name,sic_codes
+D001,Fidessa Group plc,03234176,FIDESSA GROUP HOLDINGS LIMITED,(only holding-company codes)
+D002,Dairy Crest Group plc,03162897,DAIRY CREST GROUP LIMITED,10410 10420 10512
+D003,Telford Homes plc,04118370,TELFORD HOMES LIMITED,41100
+D004,Codemasters Group Holdings plc,06123106,CODEMASTERS GROUP HOLDINGS LIMITED,58290
+D005,Equiniti Group plc,07090427,EQUINITI GROUP LIMITED,(only holding-company codes)
+D006,Vectura Group plc,03418970,VECTURA GROUP LIMITED,86900
+D007,Clinigen Group plc,06771928,CLINIGEN LIMITED,(only holding-company codes)
+D008,Ideagen plc,02805019,IDEAGEN LIMITED,62012
+D009,Hyve Group plc,01927339,HYVE GROUP LIMITED,(only holding-company codes)
+D010,DWF Group plc,11561594,DWF GROUP LIMITED,(only holding-company codes)
+D011,Hotel Chocolat Group plc,08612206,HOTEL CHOCOLAT GROUP LIMITED,(only holding-company codes)
+D012,Wincanton plc,04178808,WINCANTON LIMITED,49410 52103 52219 52243
+D013,Spirent Communications plc,00470893,(set by hand in data/company_numbers.csv),61900
+D014,Loungers plc,11910770,LOUNGERS LIMITED,56101
+D015,Learning Technologies Group plc,07176993,LEARNING TECHNOLOGIES GROUP LIMITED,74909
+D016,Good Energy Group plc,04000623,GOOD ENERGY GROUP LIMITED,35110 35120
+D017,Kinovo plc,09095860,(set by hand in data/company_numbers.csv),(only holding-company codes)
+D018,Warehouse REIT plc,10880317,(set by hand in data/company_numbers.csv),64306
+D019,Alphawave IP Group plc,13073661,ALPHAWAVE IP GROUP LIMITED,(only holding-company codes)
+D020,Ricardo plc,00222915,RICARDO LIMITED,71122
+D021,Renold plc,00249688,RENOLD LIMITED,(only holding-company codes)
+D022,Inspired plc,07639760,(set by hand in data/company_numbers.csv),74909
+D023,Alpha Group International plc,07262416,ALPHA GROUP INTERNATIONAL LIMITED,64999
+D024,Frenkel Topping Group plc,04726826,FRENKEL TOPPING GROUP LIMITED,(only holding-company codes)
+D025,Idox plc,03984070,IDOX LIMITED,(only holding-company codes)

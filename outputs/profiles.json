@@ -1,0 +1,361 @@
+{
+  "D001": {
+    "deal_id": "D001",
+    "sector": "Software & IT",
+    "sub_sector": "Capital markets software",
+    "business": "A UK-listed software company that sells trading, market data and connectivity systems to investment banks, brokers and asset managers. Customers are spread globally and most revenue comes from outside the UK. Revenue is largely recurring, from subscriptions and long-term licence and service contracts.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2017",
+    "revenue_gbp_m": 353.9,
+    "ebitda_gbp_m": 89.1,
+    "ebitda_margin_pct": 25.2,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Software & IT - Capital markets software\nListing: UK-listed plc\nBusiness: A UK-listed software company that sells trading, market data and connectivity systems to investment banks, brokers and asset managers. Customers are spread globally and most revenue comes from outside the UK. Revenue is largely recurring, from subscriptions and long-term licence and service contracts.\nLatest financial year before the sale (year to Dec 2017):\n  Revenue: £353.9m\n  EBITDA: £89.1m (margin 25.2%)"
+  },
+  "D002": {
+    "deal_id": "D002",
+    "sector": "Food & consumer goods",
+    "sub_sector": "Branded dairy products (cheese, spreads)",
+    "business": "A UK-listed dairy food producer that makes branded cheese, butter and spreads, sold mainly to UK supermarkets. It runs its own creameries and also produces dairy-derived nutritional ingredients for food manufacturers. Revenue is concentrated in the UK grocery channel.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2018",
+    "revenue_gbp_m": 456.8,
+    "ebitda_gbp_m": 90.2,
+    "ebitda_margin_pct": 19.7,
+    "sic_codes": [
+      "10410",
+      "10420",
+      "10512"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Food & consumer goods - Branded dairy products (cheese, spreads)\nListing: UK-listed plc\nBusiness: A UK-listed dairy food producer that makes branded cheese, butter and spreads, sold mainly to UK supermarkets. It runs its own creameries and also produces dairy-derived nutritional ingredients for food manufacturers. Revenue is concentrated in the UK grocery channel.\nLatest financial year before the sale (year to Mar 2018):\n  Revenue: £456.8m\n  EBITDA: £90.2m (margin 19.7%)\nUK SIC codes: 10410, 10420, 10512"
+  },
+  "D003": {
+    "deal_id": "D003",
+    "sector": "Real estate & housebuilding",
+    "sub_sector": "London residential developer (build to rent)",
+    "business": "A UK-listed residential developer that builds mid-market apartments in London, mainly in the east of the city. A growing share of its work is building rental schemes for institutional investors, alongside homes for private sale. All of its activity is in London.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2019",
+    "revenue_gbp_m": 336.1,
+    "ebitda_gbp_m": 42.2,
+    "ebitda_margin_pct": 12.6,
+    "sic_codes": [
+      "41100"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Real estate & housebuilding - London residential developer (build to rent)\nListing: UK-listed plc\nBusiness: A UK-listed residential developer that builds mid-market apartments in London, mainly in the east of the city. A growing share of its work is building rental schemes for institutional investors, alongside homes for private sale. All of its activity is in London.\nLatest financial year before the sale (year to Mar 2019):\n  Revenue: £336.1m\n  EBITDA: £42.2m (margin 12.6%)\nUK SIC codes: 41100"
+  },
+  "D004": {
+    "deal_id": "D004",
+    "sector": "Media & entertainment",
+    "sub_sector": "Racing video game developer and publisher",
+    "business": "A UK-listed video game developer and publisher that specialises in racing games for consoles and PC. Its catalogue includes several officially licensed motorsport titles alongside its own franchises. Development studios are mainly in the UK and sales are global, increasingly digital.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2020",
+    "revenue_gbp_m": 76.0,
+    "ebitda_gbp_m": 45.6,
+    "ebitda_margin_pct": 60.0,
+    "sic_codes": [
+      "58290"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Media & entertainment - Racing video game developer and publisher\nListing: UK-listed plc\nBusiness: A UK-listed video game developer and publisher that specialises in racing games for consoles and PC. Its catalogue includes several officially licensed motorsport titles alongside its own franchises. Development studios are mainly in the UK and sales are global, increasingly digital.\nLatest financial year before the sale (year to Mar 2020):\n  Revenue: £76.0m\n  EBITDA: £45.6m (margin 60.0%)\nUK SIC codes: 58290"
+  },
+  "D005": {
+    "deal_id": "D005",
+    "sector": "Business & professional services",
+    "sub_sector": "Share registration, pensions administration and payments services",
+    "business": "A UK-listed provider of outsourced administration services: share registration and shareholder services, pension administration, and payment and remediation services. Clients are large listed companies, pension schemes and public-sector bodies. It also runs a growing US share registration business.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2020",
+    "revenue_gbp_m": 471.8,
+    "ebitda_gbp_m": 91.7,
+    "ebitda_margin_pct": 19.4,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Business & professional services - Share registration, pensions administration and payments services\nListing: UK-listed plc\nBusiness: A UK-listed provider of outsourced administration services: share registration and shareholder services, pension administration, and payment and remediation services. Clients are large listed companies, pension schemes and public-sector bodies. It also runs a growing US share registration business.\nLatest financial year before the sale (year to Dec 2020):\n  Revenue: £471.8m\n  EBITDA: £91.7m (margin 19.4%)"
+  },
+  "D006": {
+    "deal_id": "D006",
+    "sector": "Healthcare & pharma",
+    "sub_sector": "Inhaled drug CDMO",
+    "business": "A UK-listed specialist in inhaled medicines that develops and manufactures inhaled drugs and inhaler devices for pharmaceutical partners. Income comes from development and manufacturing contracts plus royalties on partners' products. It has research and manufacturing sites in the UK and continental Europe.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2020",
+    "revenue_gbp_m": 190.6,
+    "ebitda_gbp_m": 57.3,
+    "ebitda_margin_pct": 30.1,
+    "sic_codes": [
+      "86900"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Healthcare & pharma - Inhaled drug CDMO\nListing: UK-listed plc\nBusiness: A UK-listed specialist in inhaled medicines that develops and manufactures inhaled drugs and inhaler devices for pharmaceutical partners. Income comes from development and manufacturing contracts plus royalties on partners' products. It has research and manufacturing sites in the UK and continental Europe.\nLatest financial year before the sale (year to Dec 2020):\n  Revenue: £190.6m\n  EBITDA: £57.3m (margin 30.1%)\nUK SIC codes: 86900"
+  },
+  "D007": {
+    "deal_id": "D007",
+    "sector": "Healthcare & pharma",
+    "sub_sector": "Specialty pharma products and clinical services",
+    "business": "A UK-listed pharmaceutical services company that supplies unlicensed and hard-to-access medicines to hospitals worldwide and provides clinical trial supply services. It also owns a portfolio of niche specialty medicines. Operations and customers are international.",
+    "listing": "UK-listed plc",
+    "financial_year": "Jun 2021",
+    "revenue_gbp_m": 523.6,
+    "ebitda_gbp_m": 116.2,
+    "ebitda_margin_pct": 22.2,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Healthcare & pharma - Specialty pharma products and clinical services\nListing: UK-listed plc\nBusiness: A UK-listed pharmaceutical services company that supplies unlicensed and hard-to-access medicines to hospitals worldwide and provides clinical trial supply services. It also owns a portfolio of niche specialty medicines. Operations and customers are international.\nLatest financial year before the sale (year to Jun 2021):\n  Revenue: £523.6m\n  EBITDA: £116.2m (margin 22.2%)"
+  },
+  "D008": {
+    "deal_id": "D008",
+    "sector": "Software & IT",
+    "sub_sector": "Compliance and risk management software (SaaS)",
+    "business": "A UK-listed software company that sells quality, compliance, audit and risk management software, increasingly as SaaS. Customers are in regulated industries such as healthcare, aviation, financial services and manufacturing. Revenue is highly recurring and the company has grown through many small acquisitions.",
+    "listing": "UK-listed plc",
+    "financial_year": "Apr 2021",
+    "revenue_gbp_m": 65.6,
+    "ebitda_gbp_m": 20.2,
+    "ebitda_margin_pct": 30.8,
+    "sic_codes": [
+      "62012"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Software & IT - Compliance and risk management software (SaaS)\nListing: UK-listed plc\nBusiness: A UK-listed software company that sells quality, compliance, audit and risk management software, increasingly as SaaS. Customers are in regulated industries such as healthcare, aviation, financial services and manufacturing. Revenue is highly recurring and the company has grown through many small acquisitions.\nLatest financial year before the sale (year to Apr 2021):\n  Revenue: £65.6m\n  EBITDA: £20.2m (margin 30.8%)\nUK SIC codes: 62012"
+  },
+  "D009": {
+    "deal_id": "D009",
+    "sector": "Media & entertainment",
+    "sub_sector": "Trade exhibitions and events organiser",
+    "business": "A UK-listed organiser of business-to-business trade exhibitions and conferences. It runs a portfolio of large annual events across several countries, with a focus on retail and technology. Revenue comes from exhibitor stand sales, sponsorship and delegate tickets.",
+    "listing": "UK-listed plc",
+    "financial_year": "Sep 2022",
+    "revenue_gbp_m": 122.5,
+    "ebitda_gbp_m": 23.7,
+    "ebitda_margin_pct": 19.3,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Media & entertainment - Trade exhibitions and events organiser\nListing: UK-listed plc\nBusiness: A UK-listed organiser of business-to-business trade exhibitions and conferences. It runs a portfolio of large annual events across several countries, with a focus on retail and technology. Revenue comes from exhibitor stand sales, sponsorship and delegate tickets.\nLatest financial year before the sale (year to Sep 2022):\n  Revenue: £122.5m\n  EBITDA: £23.7m (margin 19.3%)"
+  },
+  "D010": {
+    "deal_id": "D010",
+    "sector": "Business & professional services",
+    "sub_sector": "Legal and business services",
+    "business": "A UK-listed international legal business combining a full-service law firm with managed legal services and connected business services. It has offices across the UK, Europe, the Middle East and Australia. Clients are mainly corporates, insurers and financial institutions.",
+    "listing": "UK-listed plc",
+    "financial_year": "Apr 2022",
+    "revenue_gbp_m": 416.1,
+    "ebitda_gbp_m": 57.1,
+    "ebitda_margin_pct": 13.7,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Business & professional services - Legal and business services\nListing: UK-listed plc\nBusiness: A UK-listed international legal business combining a full-service law firm with managed legal services and connected business services. It has offices across the UK, Europe, the Middle East and Australia. Clients are mainly corporates, insurers and financial institutions.\nLatest financial year before the sale (year to Apr 2022):\n  Revenue: £416.1m\n  EBITDA: £57.1m (margin 13.7%)"
+  },
+  "D011": {
+    "deal_id": "D011",
+    "sector": "Food & consumer goods",
+    "sub_sector": "Premium chocolate brand and retailer",
+    "business": "A UK-listed premium chocolate brand that designs, makes and sells its own products. It sells through its own UK shops, online and to wholesale customers, with some international expansion. The business is vertically integrated from manufacturing to retail.",
+    "listing": "UK-listed plc",
+    "financial_year": "Jul 2023",
+    "revenue_gbp_m": 204.5,
+    "ebitda_gbp_m": 22.6,
+    "ebitda_margin_pct": 11.1,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Food & consumer goods - Premium chocolate brand and retailer\nListing: UK-listed plc\nBusiness: A UK-listed premium chocolate brand that designs, makes and sells its own products. It sells through its own UK shops, online and to wholesale customers, with some international expansion. The business is vertically integrated from manufacturing to retail.\nLatest financial year before the sale (year to Jul 2023):\n  Revenue: £204.5m\n  EBITDA: £22.6m (margin 11.1%)"
+  },
+  "D012": {
+    "deal_id": "D012",
+    "sector": "Transport & logistics",
+    "sub_sector": "Contract logistics and warehousing",
+    "business": "A UK-listed contract logistics company providing warehousing, transport and e-commerce fulfilment. Customers include grocery and general retailers, industrial firms, public-sector bodies and defence. Almost all revenue is in the UK and comes from multi-year contracts.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2023",
+    "revenue_gbp_m": 1462.0,
+    "ebitda_gbp_m": 121.9,
+    "ebitda_margin_pct": 8.3,
+    "sic_codes": [
+      "49410",
+      "52103",
+      "52219",
+      "52243"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Transport & logistics - Contract logistics and warehousing\nListing: UK-listed plc\nBusiness: A UK-listed contract logistics company providing warehousing, transport and e-commerce fulfilment. Customers include grocery and general retailers, industrial firms, public-sector bodies and defence. Almost all revenue is in the UK and comes from multi-year contracts.\nLatest financial year before the sale (year to Mar 2023):\n  Revenue: £1,462.0m\n  EBITDA: £121.9m (margin 8.3%)\nUK SIC codes: 49410, 52103, 52219, 52243"
+  },
+  "D013": {
+    "deal_id": "D013",
+    "sector": "Telecoms",
+    "sub_sector": "Network test and assurance equipment and software",
+    "business": "A UK-listed technology company that sells test, assurance and automation products (hardware and software) for communications networks. Customers are telecoms operators, network equipment makers and large enterprises. Most revenue comes from the Americas and Asia, and it reports in US dollars.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2023",
+    "revenue_gbp_m": 381.5,
+    "ebitda_gbp_m": 44.3,
+    "ebitda_margin_pct": 11.6,
+    "sic_codes": [
+      "61900"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Telecoms - Network test and assurance equipment and software\nListing: UK-listed plc\nBusiness: A UK-listed technology company that sells test, assurance and automation products (hardware and software) for communications networks. Customers are telecoms operators, network equipment makers and large enterprises. Most revenue comes from the Americas and Asia, and it reports in US dollars.\nLatest financial year before the sale (year to Dec 2023):\n  Revenue: £381.5m\n  EBITDA: £44.3m (margin 11.6%)\nUK SIC codes: 61900"
+  },
+  "D014": {
+    "deal_id": "D014",
+    "sector": "Leisure & hospitality",
+    "sub_sector": "Neighbourhood cafe-bar restaurants",
+    "business": "A UK-listed operator of several hundred relaxed all-day cafe-bar restaurants, mainly in town centres and suburbs across England and Wales. Each site serves breakfast through to evening drinks. The business has grown quickly by opening new sites.",
+    "listing": "UK-listed plc",
+    "financial_year": "Apr 2024",
+    "revenue_gbp_m": 353.5,
+    "ebitda_gbp_m": 51.5,
+    "ebitda_margin_pct": 14.6,
+    "sic_codes": [
+      "56101"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Leisure & hospitality - Neighbourhood cafe-bar restaurants\nListing: UK-listed plc\nBusiness: A UK-listed operator of several hundred relaxed all-day cafe-bar restaurants, mainly in town centres and suburbs across England and Wales. Each site serves breakfast through to evening drinks. The business has grown quickly by opening new sites.\nLatest financial year before the sale (year to Apr 2024):\n  Revenue: £353.5m\n  EBITDA: £51.5m (margin 14.6%)\nUK SIC codes: 56101"
+  },
+  "D015": {
+    "deal_id": "D015",
+    "sector": "Software & IT",
+    "sub_sector": "Digital learning and talent management software and services",
+    "business": "A UK-listed group of digital learning, talent management and workforce software and content businesses. Clients are large corporates and government bodies, with significant revenue from North America. The group was built mainly through acquisitions.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2023",
+    "revenue_gbp_m": 562.3,
+    "ebitda_gbp_m": 110.4,
+    "ebitda_margin_pct": 19.6,
+    "sic_codes": [
+      "74909"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Software & IT - Digital learning and talent management software and services\nListing: UK-listed plc\nBusiness: A UK-listed group of digital learning, talent management and workforce software and content businesses. Clients are large corporates and government bodies, with significant revenue from North America. The group was built mainly through acquisitions.\nLatest financial year before the sale (year to Dec 2023):\n  Revenue: £562.3m\n  EBITDA: £110.4m (margin 19.6%)\nUK SIC codes: 74909"
+  },
+  "D016": {
+    "deal_id": "D016",
+    "sector": "Energy, utilities & environment",
+    "sub_sector": "Renewable electricity supply and home energy services",
+    "business": "A UK-listed independent renewable electricity and gas supplier to homes and businesses. It buys power from small independent renewable generators. It is growing a home energy services arm that installs heat pumps and solar panels.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2023",
+    "revenue_gbp_m": 254.7,
+    "ebitda_gbp_m": 8.2,
+    "ebitda_margin_pct": 3.2,
+    "sic_codes": [
+      "35110",
+      "35120"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Energy, utilities & environment - Renewable electricity supply and home energy services\nListing: UK-listed plc\nBusiness: A UK-listed independent renewable electricity and gas supplier to homes and businesses. It buys power from small independent renewable generators. It is growing a home energy services arm that installs heat pumps and solar panels.\nLatest financial year before the sale (year to Dec 2023):\n  Revenue: £254.7m\n  EBITDA: £8.2m (margin 3.2%)\nUK SIC codes: 35110, 35120"
+  },
+  "D017": {
+    "deal_id": "D017",
+    "sector": "Construction & property services",
+    "sub_sector": "Social housing compliance and property services",
+    "business": "A UK-listed provider of compliance and property services, including gas, electrical and fire safety maintenance and building works. Customers are mainly social housing landlords and other public-sector bodies. Work is delivered under multi-year framework contracts.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2024",
+    "revenue_gbp_m": 64.1,
+    "ebitda_gbp_m": 7.2,
+    "ebitda_margin_pct": 11.2,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Construction & property services - Social housing compliance and property services\nListing: UK-listed plc\nBusiness: A UK-listed provider of compliance and property services, including gas, electrical and fire safety maintenance and building works. Customers are mainly social housing landlords and other public-sector bodies. Work is delivered under multi-year framework contracts.\nLatest financial year before the sale (year to Mar 2024):\n  Revenue: £64.1m\n  EBITDA: £7.2m (margin 11.2%)"
+  },
+  "D018": {
+    "deal_id": "D018",
+    "sector": "Real estate & housebuilding",
+    "sub_sector": "Multi-let urban warehouse REIT",
+    "business": "A UK-listed real estate investment trust that owns a portfolio of multi-let urban warehouses and light industrial units across the UK. Its tenants are many small and medium-sized businesses. Income is rental, with value added through active asset management.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2024",
+    "revenue_gbp_m": 47.1,
+    "ebitda_gbp_m": 35.0,
+    "ebitda_margin_pct": 74.3,
+    "sic_codes": [
+      "64306"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Real estate & housebuilding - Multi-let urban warehouse REIT\nListing: UK-listed plc\nBusiness: A UK-listed real estate investment trust that owns a portfolio of multi-let urban warehouses and light industrial units across the UK. Its tenants are many small and medium-sized businesses. Income is rental, with value added through active asset management.\nLatest financial year before the sale (year to Mar 2024):\n  Revenue: £47.1m\n  EBITDA: £35.0m (margin 74.3%)\nUK SIC codes: 64306"
+  },
+  "D019": {
+    "deal_id": "D019",
+    "sector": "Semiconductors & hardware",
+    "sub_sector": "High-speed connectivity IP, custom silicon and chiplets",
+    "business": "A UK-listed semiconductor company that licenses high-speed data connectivity IP and designs custom chips and chiplets. Customers are chipmakers and hyperscale data centre operators building AI and networking hardware. Revenue is mainly from North America and Asia, and it reports in US dollars.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2024",
+    "revenue_gbp_m": 240.7,
+    "ebitda_gbp_m": 18.2,
+    "ebitda_margin_pct": 7.6,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Semiconductors & hardware - High-speed connectivity IP, custom silicon and chiplets\nListing: UK-listed plc\nBusiness: A UK-listed semiconductor company that licenses high-speed data connectivity IP and designs custom chips and chiplets. Customers are chipmakers and hyperscale data centre operators building AI and networking hardware. Revenue is mainly from North America and Asia, and it reports in US dollars.\nLatest financial year before the sale (year to Dec 2024):\n  Revenue: £240.7m\n  EBITDA: £18.2m (margin 7.6%)"
+  },
+  "D020": {
+    "deal_id": "D020",
+    "sector": "Business & professional services",
+    "sub_sector": "Environmental, energy and engineering consultancy",
+    "business": "A UK-listed engineering and environmental consultancy working on energy transition, environmental policy, rail, defence and transport projects. Clients are governments, regulators and industrial companies worldwide. It also has a smaller niche business manufacturing high-performance engineered products.",
+    "listing": "UK-listed plc",
+    "financial_year": "Jun 2024",
+    "revenue_gbp_m": 474.7,
+    "ebitda_gbp_m": 53.3,
+    "ebitda_margin_pct": 11.2,
+    "sic_codes": [
+      "71122"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Business & professional services - Environmental, energy and engineering consultancy\nListing: UK-listed plc\nBusiness: A UK-listed engineering and environmental consultancy working on energy transition, environmental policy, rail, defence and transport projects. Clients are governments, regulators and industrial companies worldwide. It also has a smaller niche business manufacturing high-performance engineered products.\nLatest financial year before the sale (year to Jun 2024):\n  Revenue: £474.7m\n  EBITDA: £53.3m (margin 11.2%)\nUK SIC codes: 71122"
+  },
+  "D021": {
+    "deal_id": "D021",
+    "sector": "Industrials",
+    "sub_sector": "Industrial chain and power transmission products",
+    "business": "A UK-listed manufacturer of industrial chain and power transmission products such as gears and couplings. It has manufacturing sites in several countries. Customers are industrial manufacturers and distributors across many end markets.",
+    "listing": "UK-listed plc",
+    "financial_year": "Mar 2024",
+    "revenue_gbp_m": 241.4,
+    "ebitda_gbp_m": 39.5,
+    "ebitda_margin_pct": 16.4,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Industrials - Industrial chain and power transmission products\nListing: UK-listed plc\nBusiness: A UK-listed manufacturer of industrial chain and power transmission products such as gears and couplings. It has manufacturing sites in several countries. Customers are industrial manufacturers and distributors across many end markets.\nLatest financial year before the sale (year to Mar 2024):\n  Revenue: £241.4m\n  EBITDA: £39.5m (margin 16.4%)"
+  },
+  "D022": {
+    "deal_id": "D022",
+    "sector": "Energy, utilities & environment",
+    "sub_sector": "Energy procurement and sustainability advisory",
+    "business": "A UK-listed energy consultancy that buys energy on behalf of corporate clients and advises them on sustainability and decarbonisation. Clients are mainly mid-sized and large UK businesses. Revenue comes largely from commissions and recurring advisory fees.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2024",
+    "revenue_gbp_m": 93.8,
+    "ebitda_gbp_m": 22.1,
+    "ebitda_margin_pct": 23.6,
+    "sic_codes": [
+      "74909"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Energy, utilities & environment - Energy procurement and sustainability advisory\nListing: UK-listed plc\nBusiness: A UK-listed energy consultancy that buys energy on behalf of corporate clients and advises them on sustainability and decarbonisation. Clients are mainly mid-sized and large UK businesses. Revenue comes largely from commissions and recurring advisory fees.\nLatest financial year before the sale (year to Dec 2024):\n  Revenue: £93.8m\n  EBITDA: £22.1m (margin 23.6%)\nUK SIC codes: 74909"
+  },
+  "D023": {
+    "deal_id": "D023",
+    "sector": "Financial services",
+    "sub_sector": "B2B cross-border FX and multi-currency accounts",
+    "business": "A UK-listed financial technology company providing cross-border payments, foreign exchange risk management and multi-currency accounts to businesses and alternative investment funds. Clients are international and it has offices in several countries. Apart from trading income it earns significant interest income on client balances.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2024",
+    "revenue_gbp_m": 135.6,
+    "ebitda_gbp_m": 48.3,
+    "ebitda_margin_pct": 35.6,
+    "sic_codes": [
+      "64999"
+    ],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Financial services - B2B cross-border FX and multi-currency accounts\nListing: UK-listed plc\nBusiness: A UK-listed financial technology company providing cross-border payments, foreign exchange risk management and multi-currency accounts to businesses and alternative investment funds. Clients are international and it has offices in several countries. Apart from trading income it earns significant interest income on client balances.\nLatest financial year before the sale (year to Dec 2024):\n  Revenue: £135.6m\n  EBITDA: £48.3m (margin 35.6%)\nUK SIC codes: 64999"
+  },
+  "D024": {
+    "deal_id": "D024",
+    "sector": "Financial services",
+    "sub_sector": "Financial and professional services for personal injury and clinical negligence claimants",
+    "business": "A UK-listed financial and professional services group serving people who have received personal injury or clinical negligence settlements. It manages their compensation funds and provides expert witness, cost consultancy and related services to claimant law firms. Almost all revenue is in the UK.",
+    "listing": "UK-listed plc",
+    "financial_year": "Dec 2024",
+    "revenue_gbp_m": 37.4,
+    "ebitda_gbp_m": 7.9,
+    "ebitda_margin_pct": 21.1,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Financial services - Financial and professional services for personal injury and clinical negligence claimants\nListing: UK-listed plc\nBusiness: A UK-listed financial and professional services group serving people who have received personal injury or clinical negligence settlements. It manages their compensation funds and provides expert witness, cost consultancy and related services to claimant law firms. Almost all revenue is in the UK.\nLatest financial year before the sale (year to Dec 2024):\n  Revenue: £37.4m\n  EBITDA: £7.9m (margin 21.1%)"
+  },
+  "D025": {
+    "deal_id": "D025",
+    "sector": "Software & IT",
+    "sub_sector": "Public-sector information management and geospatial software",
+    "business": "A UK-listed software company providing information management software to public-sector bodies, especially local government for planning, elections and regulatory services. It also sells engineering document management and geospatial software. Revenue is largely recurring.",
+    "listing": "UK-listed plc",
+    "financial_year": "Oct 2024",
+    "revenue_gbp_m": 87.6,
+    "ebitda_gbp_m": 23.6,
+    "ebitda_margin_pct": 26.9,
+    "sic_codes": [],
+    "prompt_text": "TARGET COMPANY (anonymised)\nSector: Software & IT - Public-sector information management and geospatial software\nListing: UK-listed plc\nBusiness: A UK-listed software company providing information management software to public-sector bodies, especially local government for planning, elections and regulatory services. It also sells engineering document management and geospatial software. Revenue is largely recurring.\nLatest financial year before the sale (year to Oct 2024):\n  Revenue: £87.6m\n  EBITDA: £23.6m (margin 26.9%)"
+  }
+}

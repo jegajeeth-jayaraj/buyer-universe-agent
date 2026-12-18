@@ -1,0 +1,26 @@
+deal_id,target_name,real_acquirer,model_acquirer,model_year,model_confidence,similarity,verdict
+D001,Fidessa Group plc,ION Investment Group,ION Investment Group,2018.0,high,1.0,Yes
+D002,Dairy Crest Group plc,Saputo Inc.,Saputo Inc.,2018.0,high,1.0,Yes
+D003,Telford Homes plc,CBRE Group Inc.,CBRE Group,2019.0,high,1.0,Yes
+D004,Codemasters Group Holdings plc,Electronic Arts Inc.,Electronic Arts,2020.0,high,1.0,Yes
+D005,Equiniti Group plc,Siris Capital Group,Siris Capital Group,2021.0,high,1.0,Yes
+D006,Vectura Group plc,Philip Morris International,Philip Morris International,2021.0,high,1.0,Yes
+D007,Clinigen Group plc,Triton,Triton Partners,2021.0,high,1.0,Yes
+D008,Ideagen plc,Hg,Hg,2022.0,high,1.0,Yes
+D009,Hyve Group plc,Providence Equity Partners,Providence Equity Partners,2023.0,high,1.0,Yes
+D010,DWF Group plc,Inflexion Private Equity,Inflexion Private Equity,2023.0,high,1.0,Yes
+D011,Hotel Chocolat Group plc,Mars Inc.,"Mars, Incorporated",2023.0,high,0.38,Yes
+D012,Wincanton plc,GXO Logistics Inc.,GXO Logistics,2024.0,high,1.0,Yes
+D013,Spirent Communications plc,Keysight Technologies Inc.,Keysight Technologies,2024.0,high,1.0,Yes
+D014,Loungers plc,Fortress Investment Group,,,high,0.0,No
+D015,Learning Technologies Group plc,General Atlantic,,,high,0.0,No
+D016,Good Energy Group plc,Esyasoft Holding Ltd,,,high,0.0,No
+D017,Kinovo plc,Sureserve Group Ltd,,,high,0.0,No
+D018,Warehouse REIT plc,Blackstone,,,high,0.0,No
+D019,Alphawave IP Group plc,Qualcomm Inc.,,,high,0.0,No
+D020,Ricardo plc,WSP Global Inc.,,,high,0.0,No
+D021,Renold plc,MPE Partners,,,high,0.0,No
+D022,Inspired plc,HGGC,,,high,0.0,No
+D023,Alpha Group International plc,Corpay Inc.,,,high,0.0,No
+D024,Frenkel Topping Group plc,Harwood Private Equity,,,high,0.0,No
+D025,Idox plc,Long Path Partners,,,high,0.0,No
