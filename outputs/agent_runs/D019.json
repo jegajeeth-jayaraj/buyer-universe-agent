@@ -1,0 +1,226 @@
+{
+  "deal_id": "D019",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Arm Holdings plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "ARM",
+      "fit_score": 5,
+      "rationale": "High strategic alignment in IP licensing models and significant presence in the data center and AI semiconductor ecosystem.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Synopsys, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "SNPS",
+      "fit_score": 5,
+      "rationale": "Leading EDA provider with a history of acquiring specialized IP assets to broaden its portfolio for custom silicon design.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Cadence Design Systems, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "CDNS",
+      "fit_score": 5,
+      "rationale": "Highly synergistic with their existing connectivity IP and system-on-chip design enablement tools.",
+      "rank": 3
+    },
+    {
+      "llm_order": 4,
+      "name": "Marvell Technology, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "MRVL",
+      "fit_score": 4,
+      "rationale": "Strong focus on data infrastructure and high-speed connectivity; integration of chiplet technology is a core priority.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "Broadcom Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "AVGO",
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer in the semiconductor space with a massive footprint in high-speed networking silicon.",
+      "rank": 5
+    },
+    {
+      "llm_order": 6,
+      "name": "NVIDIA Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "NVDA",
+      "fit_score": 4,
+      "rationale": "Expanding vertical integration in AI data center hardware and chiplet architectures to maintain market leadership.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Siemens AG",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "SIE.DE",
+      "fit_score": 4,
+      "rationale": "Through their Mentor Graphics division, they have a strong interest in acquiring specialized IP for semiconductor design.",
+      "rank": 7
+    },
+    {
+      "llm_order": 8,
+      "name": "KLA Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KLAC",
+      "fit_score": 3,
+      "rationale": "Seeking to expand beyond process control into hardware and IP components that support the broader semiconductor supply chain.",
+      "rank": 8
+    },
+    {
+      "llm_order": 9,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large-cap PE firm with significant experience in technology sector carve-outs and semiconductor value-add strategies.",
+      "rank": 9
+    },
+    {
+      "llm_order": 10,
+      "name": "Thoma Bravo",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Deep expertise in software and technology investments with the scale to take public IP companies private.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 3,
+      "rationale": "Strong track record in executing complex semiconductor and tech infrastructure acquisitions globally.",
+      "rank": 11
+    },
+    {
+      "llm_order": 12,
+      "name": "MediaTek Inc.",
+      "buyer_type": "Strategic",
+      "country": "Taiwan",
+      "listed": true,
+      "ticker": "2454.TW",
+      "fit_score": 3,
+      "rationale": "Looking to diversify its product portfolio beyond mobile towards high-growth high-speed data centre infrastructure.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Rambus Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "RMBS",
+      "fit_score": 3,
+      "rationale": "Business model focuses heavily on semiconductor IP licensing; high overlap with connectivity and memory interface domains.",
+      "rank": 13
+    },
+    {
+      "llm_order": 14,
+      "name": "STMicroelectronics N.V.",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "STM",
+      "fit_score": 3,
+      "rationale": "Interested in enhancing their design ecosystem for industrial and automotive high-speed data applications.",
+      "rank": 14
+    },
+    {
+      "llm_order": 15,
+      "name": "Brookfield Asset Management",
+      "buyer_type": "PE",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "BAM",
+      "fit_score": 2,
+      "rationale": "Targeting technology infrastructure and hardware companies that benefit from the AI-driven data center boom.",
+      "rank": 15
+    },
+    {
+      "llm_order": 16,
+      "name": "Intel Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "INTC",
+      "fit_score": 2,
+      "rationale": "As they move towards a foundry model, acquiring custom silicon and chiplet IP helps bolster their service offering.",
+      "rank": 16
+    },
+    {
+      "llm_order": 17,
+      "name": "Cisco Systems, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "CSCO",
+      "fit_score": 2,
+      "rationale": "Continues to acquire high-speed networking technology to underpin their data center switching and routing platforms.",
+      "rank": 17
+    },
+    {
+      "llm_order": 18,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Specialist technology investment firm with a focus on mid-market semiconductor and hardware opportunities.",
+      "rank": 18
+    },
+    {
+      "llm_order": 19,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": true,
+      "ticker": "CVC.AS",
+      "fit_score": 2,
+      "rationale": "Large European-headquartered PE firm capable of taking UK-listed tech firms private to drive operational improvements.",
+      "rank": 19
+    },
+    {
+      "llm_order": 20,
+      "name": "Analog Devices, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ADI",
+      "fit_score": 2,
+      "rationale": "Seeking further exposure to high-speed signal processing and connectivity markets.",
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "deal_id": "D021",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 2,
+      "name": "IMI plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "IMI.L",
+      "fit_score": 5,
+      "rationale": "UK-based industrial engineering group looking to expand its precision power transmission portfolio.",
+      "rank": 1
+    },
+    {
+      "llm_order": 3,
+      "name": "SKF Group",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "SKF-A.ST",
+      "fit_score": 5,
+      "rationale": "Leading global player in bearings and power transmission looking to integrate high-quality chain products.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Timken Company",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TKR",
+      "fit_score": 5,
+      "rationale": "Consolidator in the power transmission sector seeking to strengthen its chain and gear offerings.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "Tsubakimoto Chain Co.",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "6371.T",
+      "fit_score": 4,
+      "rationale": "Global leader in chain manufacturing seeking to expand its European footprint through a strategic acquisition.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Regal Rexnord Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "RRX",
+      "fit_score": 4,
+      "rationale": "Significant industry player with deep focus on motion control and power transmission solutions.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Flowtech Fluidpower plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "FLO.L",
+      "fit_score": 4,
+      "rationale": "Adjacent industrial engineering space looking to add complementary power transmission products.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "Spirax Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SPX.L",
+      "fit_score": 4,
+      "rationale": "Diversified industrial engineering group with a history of acquiring high-margin components businesses.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 3,
+      "rationale": "Mid-market PE firm with a strong track record of investing in UK industrial manufacturing platforms.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active investor in the UK mid-market industrial sector with experience in supporting cross-border expansion.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Carlyle Group",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "CG",
+      "fit_score": 3,
+      "rationale": "Global firm with significant resources to execute a buy-and-build strategy in the industrial sector.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Triton Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialist in European industrial and engineering businesses with significant operational focus.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Danaher Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "DHR",
+      "fit_score": 3,
+      "rationale": "Acquisitive conglomerate that focuses on technical industrial platforms.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Gates Industrial Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "GTES",
+      "fit_score": 3,
+      "rationale": "Direct player in the power transmission and fluid power space seeking to expand its product breadth.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Sandvik AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "SAND.ST",
+      "fit_score": 3,
+      "rationale": "Engineering firm with interest in high-performance industrial components.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "LDC",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Very active in the UK mid-market industrial space with a focus on manufacturing.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "Eaton Corporation",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "ETN",
+      "fit_score": 2,
+      "rationale": "Large diversified industrial group with interests in motion control and power systems.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "3i Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "III.L",
+      "fit_score": 2,
+      "rationale": "Long-standing investor in industrial businesses looking for steady cash-generating platforms.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Halma plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "HLMA.L",
+      "fit_score": 2,
+      "rationale": "Acquisitive UK industrial group focusing on safety and environmental technologies.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Global PE firm that frequently targets industrial manufacturing platforms for scale-up.",
+      "rank": 19
+    }
+  ]
+}

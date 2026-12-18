@@ -1,0 +1,226 @@
+{
+  "deal_id": "D014",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Mitchells & Butlers plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "MAB.L",
+      "fit_score": 5,
+      "rationale": "Leading pub and restaurant operator with deep expertise in all-day suburban hospitality and substantial operational synergies.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Whitbread PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "WTB.L",
+      "fit_score": 5,
+      "rationale": "Has a proven history of scaling multi-site casual dining and branded cafe concepts across the UK.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Stonegate Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Largest pub operator in the UK; the target would provide a more contemporary, food-focused suburban platform for their portfolio.",
+      "rank": 3
+    },
+    {
+      "llm_order": 4,
+      "name": "The Restaurant Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "RTN.L",
+      "fit_score": 4,
+      "rationale": "Experienced operator of various casual dining brands looking to consolidate market share in the neighbourhood restaurant space.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "Marston's PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "MARS.L",
+      "fit_score": 4,
+      "rationale": "Focuses on community-based pub-restaurants, making the target an ideal strategic fit for their portfolio expansion.",
+      "rank": 5
+    },
+    {
+      "llm_order": 6,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 4,
+      "rationale": "Strong track record in the European leisure and hospitality sector, capable of taking a public company private.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Large-cap private equity firm with significant appetite for consumer-facing businesses with reliable cash flows.",
+      "rank": 7
+    },
+    {
+      "llm_order": 8,
+      "name": "CapVest Partners LLP",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Specialises in buy-and-build strategies within the consumer and leisure sectors in the UK market.",
+      "rank": 8
+    },
+    {
+      "llm_order": 9,
+      "name": "Boparan Restaurant Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Multi-brand hospitality operator with deep sector knowledge and existing infrastructure to integrate a large estate.",
+      "rank": 9
+    },
+    {
+      "llm_order": 10,
+      "name": "Fuller, Smith & Turner P.L.C.",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "FSTA.L",
+      "fit_score": 3,
+      "rationale": "Premium hospitality player that could leverage the target's suburban footprint to enhance its food-led offerings.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "Greene King",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Extensive pub and restaurant portfolio that could integrate the target's sites into their managed house division.",
+      "rank": 11
+    },
+    {
+      "llm_order": 12,
+      "name": "TDR Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Deep experience in the UK leisure sector, often taking long-term positions in established consumer brands.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Centerbridge Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active investor in consumer businesses with potential for operational improvements and expansion.",
+      "rank": 13
+    },
+    {
+      "llm_order": 14,
+      "name": "Aramark",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ARMK",
+      "fit_score": 3,
+      "rationale": "Global hospitality operator seeking to expand its presence in the UK consumer-facing restaurant segment.",
+      "rank": 14
+    },
+    {
+      "llm_order": 15,
+      "name": "Compass Group PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPG.L",
+      "fit_score": 3,
+      "rationale": "Dominant global food service provider that could acquire the brand to diversify into branded high-street hospitality.",
+      "rank": 15
+    },
+    {
+      "llm_order": 16,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 2,
+      "rationale": "Has a global track record of acquiring multi-site retail and restaurant chains to accelerate growth.",
+      "rank": 16
+    },
+    {
+      "llm_order": 17,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Generalist private equity firm with a history of executing public-to-private transactions in the restaurant space.",
+      "rank": 17
+    },
+    {
+      "llm_order": 18,
+      "name": "Apollo Global Management, Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "APO",
+      "fit_score": 2,
+      "rationale": "Active in the leisure and hospitality market, looking for platforms with strong EBITDA generation and growth potential.",
+      "rank": 18
+    },
+    {
+      "llm_order": 19,
+      "name": "Elior Group",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "ELIOR.PA",
+      "fit_score": 2,
+      "rationale": "European contract catering and restaurant operator looking for further penetration into the UK neighbourhood market.",
+      "rank": 19
+    },
+    {
+      "llm_order": 20,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 2,
+      "rationale": "Large-scale institutional investor often targeting resilient UK leisure and hospitality assets for their long-term value.",
+      "rank": 20
+    }
+  ]
+}
