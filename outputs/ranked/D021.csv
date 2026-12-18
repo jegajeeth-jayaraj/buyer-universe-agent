@@ -1,0 +1,20 @@
+final_rank,llm_rank,name,buyer_type,country,fit_score,ticker,market_cap_gbp_m,net_debt_gbp_m,ebitda_gbp_m,ability,reason,excluded
+1.0,1,IMI plc,Strategic,United Kingdom,5,IMI.L,5114.3,545.5,483.0,Yes,"net debt/EBITDA 1.1x; debt headroom £1,283m vs deal £474m; market cap £5,114m",False
+2.0,2,SKF Group,Strategic,Sweden,5,SKF-A.ST,7455.9,696.6,1127.7,Yes,"net debt/EBITDA 0.6x; debt headroom £3,389m vs deal £474m; market cap £7,456m",False
+3.0,3,Timken Company,Strategic,United States,5,TKR,3715.9,1330.8,619.6,Yes,"net debt/EBITDA 2.1x; debt headroom £976m vs deal £474m; market cap £3,716m",False
+4.0,4,Tsubakimoto Chain Co.,Strategic,Japan,4,6371.T,948.4,-212.1,205.7,Yes,"net debt/EBITDA -1.0x; debt headroom £1,070m vs deal £474m; market cap £948m",False
+5.0,5,Regal Rexnord Corporation,Strategic,United States,4,RRX,6926.7,3843.0,860.9,Stretch,"net debt/EBITDA 4.5x; debt headroom £-692m vs deal £474m; market cap £6,927m",False
+6.0,7,Spirax Group plc,Strategic,United Kingdom,4,SPX.L,4414.9,691.3,419.3,Yes,"net debt/EBITDA 1.6x; debt headroom £914m vs deal £474m; market cap £4,415m",False
+7.0,8,Bridgepoint Group,PE,United Kingdom,3,BPT.L,,,,Not assessed,PE or private: no public financials,False
+8.0,9,Inflexion Private Equity,PE,United Kingdom,3,,,,,Not assessed,PE or private: no public financials,False
+9.0,10,Carlyle Group,PE,United States,3,CG,,,,Not assessed,PE or private: no public financials,False
+10.0,11,Triton Partners,PE,United Kingdom,3,,,,,Not assessed,PE or private: no public financials,False
+11.0,12,Danaher Corporation,Strategic,United States,3,DHR,108188.6,11106.0,5404.9,Yes,"net debt/EBITDA 2.1x; debt headroom £7,949m vs deal £474m; market cap £108,189m",False
+12.0,13,Gates Industrial Corporation,Strategic,United States,3,GTES,4212.1,1323.7,516.2,Yes,"net debt/EBITDA 2.6x; debt headroom £621m vs deal £474m; market cap £4,212m",False
+13.0,14,Sandvik AB,Strategic,Sweden,3,SAND.ST,20633.9,2955.2,2115.6,Yes,"net debt/EBITDA 1.4x; debt headroom £4,588m vs deal £474m; market cap £20,634m",False
+14.0,15,LDC,PE,United Kingdom,2,,,,,Not assessed,PE or private: no public financials,False
+15.0,16,Eaton Corporation,Strategic,Ireland,2,ETN,95273.9,5705.6,4140.1,Yes,"net debt/EBITDA 1.4x; debt headroom £8,923m vs deal £474m; market cap £95,274m",False
+16.0,17,3i Group plc,PE,United Kingdom,2,III.L,,,,Not assessed,PE or private: no public financials,False
+17.0,18,Halma plc,Strategic,United Kingdom,2,HLMA.L,11768.3,535.8,534.4,Yes,"net debt/EBITDA 1.0x; debt headroom £1,473m vs deal £474m; market cap £11,768m",False
+18.0,19,Advent International,PE,United States,2,,,,,Not assessed,PE or private: no public financials,False
+,6,Flowtech Fluidpower plc,Strategic,United Kingdom,4,FLO.L,38.5,20.5,-17.9,No,EBITDA/net debt unavailable; deal is 1231% of market cap £38m,True

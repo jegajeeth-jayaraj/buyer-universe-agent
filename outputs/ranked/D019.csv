@@ -1,0 +1,21 @@
+final_rank,llm_rank,name,buyer_type,country,fit_score,ticker,market_cap_gbp_m,net_debt_gbp_m,ebitda_gbp_m,ability,reason,excluded
+1,1,Arm Holdings plc,Strategic,United Kingdom,5,ARM,103831.0,-1818.2,921.2,Yes,"net debt/EBITDA -2.0x; debt headroom £5,106m vs deal £218m; market cap £103,831m",False
+2,2,"Synopsys, Inc.",Strategic,United States,5,SNPS,55530.6,-2478.7,1312.6,Yes,"net debt/EBITDA -1.9x; debt headroom £7,136m vs deal £218m; market cap £55,531m",False
+3,3,"Cadence Design Systems, Inc.",Strategic,United States,5,CDNS,59707.2,-147.0,1207.1,Yes,"net debt/EBITDA -0.1x; debt headroom £4,436m vs deal £218m; market cap £59,707m",False
+4,4,"Marvell Technology, Inc.",Strategic,United States,4,MRVL,43397.1,2499.9,740.5,Stretch,"net debt/EBITDA 3.4x; debt headroom £156m vs deal £218m; market cap £43,397m",False
+5,5,Broadcom Inc.,Strategic,United States,4,AVGO,858781.3,42871.7,18722.2,Yes,"net debt/EBITDA 2.3x; debt headroom £22,720m vs deal £218m; market cap £858,781m",False
+6,6,NVIDIA Corporation,Strategic,United States,4,NVDA,2545153.7,-24469.1,63431.3,Yes,"net debt/EBITDA -0.4x; debt headroom £246,542m vs deal £218m; market cap £2,545,154m",False
+7,7,Siemens AG,Strategic,Germany,4,SIE.DE,144828.4,30751.9,12987.8,Yes,"net debt/EBITDA 2.4x; debt headroom £14,769m vs deal £218m; market cap £144,828m",False
+8,8,KLA Corporation,Strategic,United States,3,KLAC,7868.5,1705.2,3082.1,Yes,"net debt/EBITDA 0.6x; debt headroom £9,146m vs deal £218m; market cap £7,868m",False
+9,9,Advent International,PE,United States,3,,,,,Not assessed,PE or private: no public financials,False
+10,10,Thoma Bravo,PE,United States,3,,,,,Not assessed,PE or private: no public financials,False
+11,11,KKR & Co. Inc.,PE,United States,3,KKR,,,,Not assessed,PE or private: no public financials,False
+12,12,MediaTek Inc.,Strategic,Taiwan,3,2454.TW,50166.7,-4950.7,3463.5,Yes,"net debt/EBITDA -1.4x; debt headroom £17,137m vs deal £218m; market cap £50,167m",False
+13,13,Rambus Inc.,Strategic,United States,3,RMBS,4590.8,-332.6,176.9,Yes,"net debt/EBITDA -1.9x; debt headroom £1,015m vs deal £218m; market cap £4,591m",False
+14,14,STMicroelectronics N.V.,Strategic,Switzerland,3,STM,18883.1,-2221.7,2788.7,Yes,"net debt/EBITDA -0.8x; debt headroom £12,046m vs deal £218m; market cap £18,883m",False
+15,15,Brookfield Asset Management,PE,Canada,2,BAM,,,,Not assessed,PE or private: no public financials,False
+16,16,Intel Corporation,Strategic,United States,2,INTC,65274.3,20581.6,6396.4,Yes,"net debt/EBITDA 3.2x; debt headroom £1,870m vs deal £218m; market cap £65,274m",False
+17,17,"Cisco Systems, Inc.",Strategic,United States,2,CSCO,192640.5,9660.8,12299.4,Yes,"net debt/EBITDA 0.8x; debt headroom £33,451m vs deal £218m; market cap £192,640m",False
+18,18,Francisco Partners,PE,United States,2,,,,,Not assessed,PE or private: no public financials,False
+19,19,CVC Capital Partners,PE,Luxembourg,2,CVC.AS,,,,Not assessed,PE or private: no public financials,False
+20,20,"Analog Devices, Inc.",Strategic,United States,2,ADI,81222.0,3893.1,3123.2,Yes,"net debt/EBITDA 1.2x; debt headroom £7,102m vs deal £218m; market cap £81,222m",False

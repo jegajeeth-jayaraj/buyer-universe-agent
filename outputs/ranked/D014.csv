@@ -1,0 +1,21 @@
+final_rank,llm_rank,name,buyer_type,country,fit_score,ticker,market_cap_gbp_m,net_debt_gbp_m,ebitda_gbp_m,ability,reason,excluded
+1.0,1,Mitchells & Butlers plc,Strategic,United Kingdom,5,MAB.L,1480.3,1455.0,450.0,Stretch,"net debt/EBITDA 3.2x; debt headroom £300m vs deal £618m; market cap £1,480m",False
+2.0,2,Whitbread PLC,Strategic,United Kingdom,5,WTB.L,5051.2,4396.6,1132.7,Stretch,"net debt/EBITDA 3.9x; debt headroom £-252m vs deal £618m; market cap £5,051m",False
+3.0,3,Stonegate Group,Strategic,United Kingdom,5,,,,,Not assessed,PE or private: no public financials,False
+4.0,4,The Restaurant Group plc,Strategic,United Kingdom,4,RTN.L,,,,No data,ticker RTN.L not found on Yahoo Finance - check the buyer exists,False
+5.0,6,Bridgepoint Group plc,PE,United Kingdom,4,BPT.L,,,,Not assessed,PE or private: no public financials,False
+6.0,7,Cinven,PE,United Kingdom,4,,,,,Not assessed,PE or private: no public financials,False
+7.0,8,CapVest Partners LLP,PE,United Kingdom,4,,,,,Not assessed,PE or private: no public financials,False
+8.0,9,Boparan Restaurant Group,Strategic,United Kingdom,4,,,,,Not assessed,PE or private: no public financials,False
+9.0,11,Greene King,Strategic,United Kingdom,3,,,,,Not assessed,PE or private: no public financials,False
+10.0,12,TDR Capital,PE,United Kingdom,3,,,,,Not assessed,PE or private: no public financials,False
+11.0,13,Centerbridge Partners,PE,United Kingdom,3,,,,,Not assessed,PE or private: no public financials,False
+12.0,14,Aramark,Strategic,United States,3,ARMK,8558.4,3858.6,926.2,Stretch,"net debt/EBITDA 4.2x; debt headroom £-437m vs deal £618m; market cap £8,558m",False
+13.0,15,Compass Group PLC,Strategic,United Kingdom,3,CPG.L,45847.3,4205.5,3259.1,Yes,"net debt/EBITDA 1.3x; debt headroom £7,382m vs deal £618m; market cap £45,847m",False
+14.0,16,KKR & Co. Inc.,PE,United States,2,KKR,,,,Not assessed,PE or private: no public financials,False
+15.0,17,Advent International,PE,United States,2,,,,,Not assessed,PE or private: no public financials,False
+16.0,18,"Apollo Global Management, Inc.",PE,United States,2,APO,,,,Not assessed,PE or private: no public financials,False
+17.0,20,Blackstone Inc.,PE,United States,2,BX,,,,Not assessed,PE or private: no public financials,False
+,5,Marston's PLC,Strategic,United Kingdom,4,MARS.L,244.5,1257.3,192.5,No,net debt/EBITDA 6.5x; debt headroom £-403m vs deal £618m; market cap £244m,True
+,10,"Fuller, Smith & Turner P.L.C.",Strategic,United Kingdom,3,FSTA.L,388.9,197.4,62.9,No,net debt/EBITDA 3.1x; debt headroom £203m vs deal £618m; market cap £389m,True
+,19,Elior Group,Strategic,France,2,ELIOR.PA,571.5,1053.9,277.9,No,net debt/EBITDA 3.8x; debt headroom £99m vs deal £618m; market cap £572m,True
