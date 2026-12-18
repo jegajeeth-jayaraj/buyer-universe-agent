@@ -1,0 +1,226 @@
+{
+  "deal_id": "D011",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Mondelez International",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "MDLZ",
+      "fit_score": 5,
+      "rationale": "Global snacking giant actively acquiring premium, vertically integrated brands to expand its upscale portfolio.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record in European consumer brands and specialty retail with experience scaling vertically integrated omnichannel models.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Lindt & Sprüngli",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "LISN.SW",
+      "fit_score": 5,
+      "rationale": "The leading premium chocolate player with a store-based retail model that would benefit from this brand's UK footprint.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Pamplona Capital Management",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "History of investing in high-end consumer goods and food businesses with potential for international brand expansion.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Ferrero Group",
+      "buyer_type": "Strategic",
+      "country": "Italy",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Aggressive acquirer of premium chocolate brands to diversify its confectionery offerings.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Exponent Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Specialist in UK mid-market consumer businesses with deep operational expertise in retail and direct-to-consumer strategy.",
+      "rank": 6
+    },
+    {
+      "llm_order": 5,
+      "name": "Nestlé",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "NSRGY",
+      "fit_score": 4,
+      "rationale": "Wants to premiumise its confectionery division and capture high-end UK retail traffic.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Significant expertise in the consumer sector and experience taking UK-listed companies private to drive growth and operational efficiency.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Hershey Company",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "HSY",
+      "fit_score": 4,
+      "rationale": "Seeking to grow its footprint in the European premium chocolate market.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "L Catterton",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "The leading consumer-focused private equity firm globally, with a specific mandate for premium food and beverage retail brands.",
+      "rank": 10
+    },
+    {
+      "llm_order": 7,
+      "name": "Barry Callebaut",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "BARN.SW",
+      "fit_score": 4,
+      "rationale": "Leading cocoa manufacturer looking for more direct-to-consumer and retail touchpoints.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "MidOcean Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong focus on branded consumer goods and food companies with vertical integration across manufacturing and retail channels.",
+      "rank": 12
+    },
+    {
+      "llm_order": 11,
+      "name": "Tesco",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "TSCO.L",
+      "fit_score": 3,
+      "rationale": "High potential for brand expansion and exclusive retail partnerships via wholesale.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Investindustrial",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Well-regarded investor in premium European consumer brands, often targeting family-owned or heritage-style companies with expansion potential.",
+      "rank": 14
+    },
+    {
+      "llm_order": 12,
+      "name": "Associated British Foods",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "ABF.L",
+      "fit_score": 3,
+      "rationale": "Already manages high-end food brands and has the scale to manage a vertically integrated retail business.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Proven capability in mid-market UK take-privates and accelerating growth for businesses with strong retail footprints.",
+      "rank": 16
+    },
+    {
+      "llm_order": 16,
+      "name": "Marks and Spencer Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "MKS.L",
+      "fit_score": 3,
+      "rationale": "Premium brand alignment; could integrate into their existing high-end food retail operations.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Triton Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Interested in businesses with complex supply chains and manufacturing elements where operational improvements can unlock significant value.",
+      "rank": 18
+    },
+    {
+      "llm_order": 19,
+      "name": "Meiji Holdings",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "2269.T",
+      "fit_score": 2,
+      "rationale": "Expansionist Japanese conglomerate looking for premium European confectionery assets.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Endless LLP",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Deep experience with UK retail and consumer businesses that require operational turnaround and professional management of integrated supply chains.",
+      "rank": 20
+    }
+  ]
+}

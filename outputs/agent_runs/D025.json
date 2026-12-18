@@ -1,0 +1,215 @@
+{
+  "deal_id": "D025",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Access Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Leading consolidator of UK public sector and local government software providers with a high recurring revenue business model.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Civica",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Dominant player in the UK public sector software market looking to expand its suite of planning and regulatory service tools.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Advanced Computer Software Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Extensive UK public sector footprint with a strategy of vertical integration across local authority services.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "CGI Group Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "GIB",
+      "fit_score": 4,
+      "rationale": "Global IT services firm with a heavy reliance on public sector contracts and a desire to bolster local government software IP.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Autodesk, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ADSK",
+      "fit_score": 4,
+      "rationale": "Global leader in geospatial and engineering document software looking to deepen its penetration into public sector planning workflows.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Harris Computer Corporation",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer of mission-critical vertical software companies with a focus on municipal and public sector software.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "Capita plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 3,
+      "rationale": "Large UK outsourcing and software provider to the public sector; acquisition would enhance their current local government service stack.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong history of backing UK-headquartered B2B software assets with recurring revenue models.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Expert investor in European B2B software companies, specifically those with high recurring revenue and regulatory resilience.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Vista Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global specialist in enterprise software acquisitions looking for stable, recurring revenue streams within the public sector.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Hexagon AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "HEXA-B.ST",
+      "fit_score": 3,
+      "rationale": "Major player in geospatial software and information technology; would view the UK planning assets as highly strategic.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Serco Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SRP.L",
+      "fit_score": 3,
+      "rationale": "Public sector service provider looking to improve internal technology delivery and add proprietary software to their public service offerings.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "TA Associates",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Highly experienced investor in software and services companies, with an affinity for UK market leaders in vertical software.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Kainos Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "KNOS.L",
+      "fit_score": 3,
+      "rationale": "UK-based digital transformation and software firm focused on the public sector; seeking to expand their software-based solution set.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Constellation Software Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "CSU.TO",
+      "fit_score": 3,
+      "rationale": "Prolific acquirer of vertical market software businesses; the target's public sector niche fits their specific investment thesis perfectly.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 2,
+      "rationale": "Mid-market European private equity firm with significant interest in the UK software and services sector.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Bentley Systems, Incorporated",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "BSY",
+      "fit_score": 2,
+      "rationale": "Strong global focus on infrastructure software which overlaps significantly with the target's engineering document management capabilities.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Infor",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Enterprise software provider with an interest in public sector vertical applications, potentially as part of a consolidation strategy.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "EPI-USE",
+      "buyer_type": "Strategic",
+      "country": "South Africa",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "International services firm with specialist interest in information management and regulatory software integration for government bodies.",
+      "rank": 19
+    }
+  ]
+}

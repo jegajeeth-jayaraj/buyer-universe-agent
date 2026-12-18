@@ -1,0 +1,226 @@
+{
+  "deal_id": "D018",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Segro plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SGRO.L",
+      "fit_score": 5,
+      "rationale": "Leading owner and developer of urban warehouses in the UK with a focus on high-quality industrial assets.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Blackstone",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Extensive experience in UK last-mile logistics and industrial real estate platforms with a focus on high-yield urban assets.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "LondonMetric Property plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "LMP.L",
+      "fit_score": 5,
+      "rationale": "High concentration in urban logistics and multi-let industrial estates fits the target's business model perfectly.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Brookfield Asset Management",
+      "buyer_type": "PE",
+      "country": "Canada",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Active global real estate investor with a strategy of acquiring stable, income-generating portfolios of industrial properties.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Tritax Big Box REIT plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BBOX.L",
+      "fit_score": 4,
+      "rationale": "Strong desire to scale exposure to smaller urban infill logistics units to complement large-scale distribution centers.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Starwood Capital Group",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong track record of taking UK-listed real estate companies private to capture value through asset management.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Legal & General Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "LGEN.L",
+      "fit_score": 4,
+      "rationale": "Institutional investor with a significant appetite for UK industrial property assets through their real assets division.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "KKR",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Significant interest in the UK industrial logistics sector, looking for scalable portfolios to build out institutional platforms.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Panattoni Europe",
+      "buyer_type": "Strategic",
+      "country": "Poland",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large developer and manager of industrial space looking to increase exposure to stable UK multi-let assets.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Deep local market knowledge and a focus on UK-based platforms with strong cash flow visibility and management upside.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "Custodian Property Income REIT plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CREI.L",
+      "fit_score": 3,
+      "rationale": "Diversified REIT with a significant component of regional industrial and logistics properties.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "TDR Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large London-based firm with a history of acquiring and optimizing mid-market businesses, comfortable with listed-to-private transactions.",
+      "rank": 12
+    },
+    {
+      "llm_order": 12,
+      "name": "CBRE Investment Management",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Manager of large institutional real estate funds that would view the portfolio as a strong core-plus asset.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "EQT Partners",
+      "buyer_type": "PE",
+      "country": "Sweden",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focus on high-quality real estate assets that offer recurring income and long-term value creation potential through digital/operational improvements.",
+      "rank": 14
+    },
+    {
+      "llm_order": 14,
+      "name": "AXA Investment Managers - Real Assets",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large European institutional player with existing exposure to UK multi-let industrial estates.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Terra Firma Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialist investor in real estate-heavy operational businesses with deep expertise in UK asset management.",
+      "rank": 16
+    },
+    {
+      "llm_order": 15,
+      "name": "Unite Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "UTG.L",
+      "fit_score": 2,
+      "rationale": "Large UK REIT operator familiar with institutional management of UK urban assets.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Ares Management",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "A highly active player in European real estate credit and equity, targeting industrial warehouse portfolios for consolidation.",
+      "rank": 18
+    },
+    {
+      "llm_order": 18,
+      "name": "DWS Group GmbH & Co. KGaA",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "DWS.DE",
+      "fit_score": 2,
+      "rationale": "European asset manager with deep penetration into the UK logistics sector through their investment funds.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Capable of executing public-to-private deals in the UK for stable asset platforms with clear portfolio management strategies.",
+      "rank": 20
+    }
+  ]
+}

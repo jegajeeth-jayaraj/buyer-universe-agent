@@ -1,0 +1,215 @@
+{
+  "deal_id": "D018",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Segro plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SGRO.L",
+      "fit_score": 5,
+      "rationale": "Leading owner and developer of urban warehouses in the UK with a focus on high-quality industrial assets.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "LondonMetric Property plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "LMP.L",
+      "fit_score": 5,
+      "rationale": "High concentration in urban logistics and multi-let industrial estates fits the target's business model perfectly.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Tritax Big Box REIT plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BBOX.L",
+      "fit_score": 4,
+      "rationale": "Strong desire to scale exposure to smaller urban infill logistics units to complement large-scale distribution centers.",
+      "rank": 3
+    },
+    {
+      "llm_order": 4,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 4,
+      "rationale": "Global leader in logistics real estate investment through their Mileway and IndCor platforms.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "Brookfield Asset Management",
+      "buyer_type": "PE",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "BAM",
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer of high-quality logistics portfolios globally looking to expand their UK industrial footprint.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Legal & General Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "LGEN.L",
+      "fit_score": 4,
+      "rationale": "Institutional investor with a significant appetite for UK industrial property assets through their real assets division.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 4,
+      "rationale": "Active investor in European real estate with a focus on the logistics sector and urban last-mile infrastructure.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Starwood Capital Group",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Major global real estate investor with deep experience in fragmented industrial portfolios.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Panattoni Europe",
+      "buyer_type": "Strategic",
+      "country": "Poland",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large developer and manager of industrial space looking to increase exposure to stable UK multi-let assets.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Custodian Property Income REIT plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CREI.L",
+      "fit_score": 3,
+      "rationale": "Diversified REIT with a significant component of regional industrial and logistics properties.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "CBRE Investment Management",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Manager of large institutional real estate funds that would view the portfolio as a strong core-plus asset.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Apollo Global Management",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "APO",
+      "fit_score": 3,
+      "rationale": "Strong interest in income-generating real estate portfolios as part of their credit and real estate strategy.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "AXA Investment Managers - Real Assets",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large European institutional player with existing exposure to UK multi-let industrial estates.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Unite Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "UTG.L",
+      "fit_score": 2,
+      "rationale": "Large UK REIT operator familiar with institutional management of UK urban assets.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "BGO (BentallGreenOak)",
+      "buyer_type": "PE",
+      "country": "Canada",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Real estate investment manager looking to deploy capital in high-demand logistics sectors in mature markets.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "GIC Private Limited",
+      "buyer_type": "PE",
+      "country": "Singapore",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Sovereign wealth fund with significant interest in high-quality, long-term income-generating UK real estate assets.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "DWS Group GmbH & Co. KGaA",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "DWS.DE",
+      "fit_score": 2,
+      "rationale": "European asset manager with deep penetration into the UK logistics sector through their investment funds.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "M&G plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "MNG.L",
+      "fit_score": 2,
+      "rationale": "Institutional manager that frequently allocates to UK industrial real estate portfolios.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Kennedy Wilson Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KW",
+      "fit_score": 2,
+      "rationale": "Global real estate investor with active interests in UK property markets and value-add strategies.",
+      "rank": 19
+    }
+  ]
+}

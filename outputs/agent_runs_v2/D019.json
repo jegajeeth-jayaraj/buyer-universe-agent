@@ -1,0 +1,226 @@
+{
+  "deal_id": "D019",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Arm Holdings plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "ARM",
+      "fit_score": 5,
+      "rationale": "High strategic alignment in IP licensing models and significant presence in the data center and AI semiconductor ecosystem.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Deep expertise in technology and semiconductor supply chains with a history of taking UK-listed technology companies private.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Synopsys, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "SNPS",
+      "fit_score": 5,
+      "rationale": "Leading EDA provider with a history of acquiring specialized IP assets to broaden its portfolio for custom silicon design.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist technology investment firm with a significant focus on hardware, IP licensing businesses, and complex corporate carve-outs.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Cadence Design Systems, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "CDNS",
+      "fit_score": 5,
+      "rationale": "Highly synergistic with their existing connectivity IP and system-on-chip design enablement tools.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Silver Lake",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Premier global technology investor with extensive experience in the semiconductor ecosystem and AI-infrastructure market.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "Marvell Technology, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "MRVL",
+      "fit_score": 4,
+      "rationale": "Strong focus on data infrastructure and high-speed connectivity; integration of chiplet technology is a core priority.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong presence in the UK mid-market with a dedicated technology team that focuses on growth-oriented IP businesses.",
+      "rank": 8
+    },
+    {
+      "llm_order": 5,
+      "name": "Broadcom Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "AVGO",
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer in the semiconductor space with a massive footprint in high-speed networking silicon.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Proven track record in infrastructure and semiconductor manufacturing, well-positioned to capitalize on AI-driven demand.",
+      "rank": 10
+    },
+    {
+      "llm_order": 6,
+      "name": "NVIDIA Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "NVDA",
+      "fit_score": 4,
+      "rationale": "Expanding vertical integration in AI data center hardware and chiplet architectures to maintain market leadership.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Deep sector focus on high-margin software and IP businesses, with high operational expertise to improve EBITDA margins.",
+      "rank": 12
+    },
+    {
+      "llm_order": 7,
+      "name": "Siemens AG",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "SIE.DE",
+      "fit_score": 4,
+      "rationale": "Through their Mentor Graphics division, they have a strong interest in acquiring specialized IP for semiconductor design.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active European buyer with a focus on high-growth technology assets and experience managing international businesses.",
+      "rank": 14
+    },
+    {
+      "llm_order": 8,
+      "name": "KLA Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KLAC",
+      "fit_score": 3,
+      "rationale": "Seeking to expand beyond process control into hardware and IP components that support the broader semiconductor supply chain.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong global technology team with experience in scaling semiconductor design and IP licensing revenue models.",
+      "rank": 16
+    },
+    {
+      "llm_order": 12,
+      "name": "MediaTek Inc.",
+      "buyer_type": "Strategic",
+      "country": "Taiwan",
+      "listed": true,
+      "ticker": "2454.TW",
+      "fit_score": 3,
+      "rationale": "Looking to diversify its product portfolio beyond mobile towards high-growth high-speed data centre infrastructure.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Warburg Pincus",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Significant experience in tech hardware and semiconductor investments, often partnering with founders to drive international expansion.",
+      "rank": 18
+    },
+    {
+      "llm_order": 13,
+      "name": "Rambus Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "RMBS",
+      "fit_score": 3,
+      "rationale": "Business model focuses heavily on semiconductor IP licensing; high overlap with connectivity and memory interface domains.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "IK Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Mid-market specialist with a strong European footprint, well-suited to operational improvement programs for UK technology firms.",
+      "rank": 20
+    }
+  ]
+}

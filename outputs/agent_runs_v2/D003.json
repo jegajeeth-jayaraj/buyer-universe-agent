@@ -1,0 +1,226 @@
+{
+  "deal_id": "D003",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Berkeley Group Holdings",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BKG.L",
+      "fit_score": 5,
+      "rationale": "Leading London residential developer with strong operational synergies in land acquisition and build-to-rent scaling.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Terra Firma Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong expertise in European real estate and asset-backed operational businesses in the UK housing sector.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Barratt Developments",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BDEV.L",
+      "fit_score": 5,
+      "rationale": "Extensive presence in London residential market and active focus on diversifying into large-scale urban regeneration.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Active investor in UK mid-market growth companies and experienced in taking UK-listed companies private.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Taylor Wimpey",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "TW.L",
+      "fit_score": 4,
+      "rationale": "High capacity to absorb mid-market London assets and expand their footprint in the build-to-rent sector.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focus on high-quality service-based business models; interest in scalable residential development platforms.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "Grainger",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "GRI.L",
+      "fit_score": 4,
+      "rationale": "The UK's largest listed residential landlord; highly motivated to acquire existing build-to-rent development platforms.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Specialist in UK mid-market buyouts with a demonstrated track record of investing in companies with complex asset bases.",
+      "rank": 8
+    },
+    {
+      "llm_order": 5,
+      "name": "Countryside Properties",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CSP.L",
+      "fit_score": 4,
+      "rationale": "Specialist in large-scale residential regeneration; strong strategic overlap with east London developments.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Lone Star Funds",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Global real estate specialists frequently seeking scale-up opportunities in the UK residential and build-to-rent markets.",
+      "rank": 10
+    },
+    {
+      "llm_order": 6,
+      "name": "Bellway",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BWY.L",
+      "fit_score": 4,
+      "rationale": "Strong balance sheet and a desire to increase exposure to London's residential supply chain.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Alchemy Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Expertise in UK special situations and restructuring, often targeting real estate and housing-linked developers.",
+      "rank": 12
+    },
+    {
+      "llm_order": 7,
+      "name": "Knight Dragon",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Major developer specializing in large, transformative London regeneration sites with institutional backing.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Castlelake",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Investment firm with deep focus on residential property, land development, and institutional build-to-rent platforms.",
+      "rank": 14
+    },
+    {
+      "llm_order": 8,
+      "name": "Ballymore Group",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Experienced urban developer with a significant track record in complex residential projects across London.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Leading UK mid-market investor with a focus on backing ambitious management teams in growing sectors like London residential.",
+      "rank": 16
+    },
+    {
+      "llm_order": 11,
+      "name": "Redrow",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "RDW.L",
+      "fit_score": 3,
+      "rationale": "Seeking to expand presence in high-density, mid-market urban residential developments.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Has the scale and public-to-private expertise to acquire significant London-based residential platforms.",
+      "rank": 18
+    },
+    {
+      "llm_order": 12,
+      "name": "Quintain",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialist in large-scale build-to-rent projects; would benefit from absorbing a London-based delivery pipeline.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Ares Management",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Significant real estate debt and equity capabilities; interested in residential platforms that offer institutional-grade rental yield.",
+      "rank": 20
+    }
+  ]
+}

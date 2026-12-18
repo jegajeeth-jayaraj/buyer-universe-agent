@@ -1,0 +1,226 @@
+{
+  "deal_id": "D015",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Instructure Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "INST",
+      "fit_score": 5,
+      "rationale": "Direct competitor in the LMS and talent management space with a strong footprint in enterprise and education.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist in European software and tech-enabled services; significant track record of acquiring edtech and workforce management platforms.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Cornerstone OnDemand, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Leading player in talent management software; scale benefits and product overlap make this a highly synergistic match.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Vista Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Dominant global software investor with a strong appetite for enterprise talent management and learning software companies at this scale.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "SAP SE",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "SAP.DE",
+      "fit_score": 4,
+      "rationale": "Strong presence in human capital management through SuccessFactors; target provides complementary niche content and digital learning tools.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Dedicated technology investor with extensive experience in scaling digital education and corporate learning businesses globally.",
+      "rank": 6
+    },
+    {
+      "llm_order": 6,
+      "name": "Workday, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "WDAY",
+      "fit_score": 4,
+      "rationale": "Expanding its 'Workday Learning' capabilities; acquisition would enhance their enterprise talent offering.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Thoma Bravo",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Highly active in the software space and well-positioned to take UK-listed companies private to consolidate into their existing portfolio.",
+      "rank": 8
+    },
+    {
+      "llm_order": 8,
+      "name": "Pearson plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "PSON.L",
+      "fit_score": 4,
+      "rationale": "Focus on digital learning and workforce skills; target provides a robust enterprise sales channel in North America.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Global firm with a strong focus on technology and digital consumer/enterprise services, frequent bidder for UK-listed software groups.",
+      "rank": 10
+    },
+    {
+      "llm_order": 10,
+      "name": "Oracle Corporation",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "ORCL",
+      "fit_score": 3,
+      "rationale": "Ongoing interest in scaling its HCM cloud suite; target adds specific expertise in digital training content.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong mid-to-large market presence in the UK with a specific mandate for acquiring and professionalising established software platforms.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Relx plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "REL.L",
+      "fit_score": 3,
+      "rationale": "Focus on high-value data and analytics; target adds value to their professional development services division.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Deep experience in the tech and telecommunications sectors; often targets established companies with international revenue streams.",
+      "rank": 14
+    },
+    {
+      "llm_order": 14,
+      "name": "SS&C Technologies Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "SSNC",
+      "fit_score": 3,
+      "rationale": "Serial acquirer of software and services companies that manage enterprise-level operational processes.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Blackstone",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Proven capability for large-scale take-privates of mature software companies with significant North American exposure.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Wolters Kluwer N.V.",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "WKL.AS",
+      "fit_score": 2,
+      "rationale": "Strong emphasis on professional software and information services; digital learning is a logical extension.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "IK Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Focus on mid-market businesses in Northern Europe, with specific expertise in professional services and digital software solutions.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Access Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Aggressive UK software acquirer that could leverage the target's products across their existing client base.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Leading European sponsor with a strong history of executing take-privates of scaled enterprise software and services companies.",
+      "rank": 20
+    }
+  ]
+}

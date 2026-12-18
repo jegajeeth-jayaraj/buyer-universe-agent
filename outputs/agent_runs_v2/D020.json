@@ -1,0 +1,226 @@
+{
+  "deal_id": "D020",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "WSP Global Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "WSP.TO",
+      "fit_score": 5,
+      "rationale": "Global leader in engineering consultancy seeking to bolster UK energy transition and rail advisory capabilities.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record of backing professional services and engineering consultancies, with a focus on ESG-aligned growth.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "RSK Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Highly acquisitive environmental consultancy platform; a strong fit for geographical and service line expansion.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Extensive experience in taking public companies private and deep expertise in the global engineering and technical services sector.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "AtkinsRéalis",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "ATRL.TO",
+      "fit_score": 5,
+      "rationale": "Direct competitor in UK infrastructure, rail, and nuclear energy advisory sectors.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Capability to execute large-scale take-private transactions for UK mid-to-large cap professional service providers.",
+      "rank": 6
+    },
+    {
+      "llm_order": 5,
+      "name": "AECOM",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ACM",
+      "fit_score": 4,
+      "rationale": "Major engineering firm looking to deepen its presence in UK public sector and defense infrastructure.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focuses on knowledge-based services and mission-critical engineering services, highly aligned with the target's consultancy model.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Arcadis NV",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "ARCAD.AS",
+      "fit_score": 4,
+      "rationale": "Strong focus on environmental sustainability and energy transition projects globally.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Leading mid-market investor with a specific appetite for UK engineering firms and industrial services businesses.",
+      "rank": 10
+    },
+    {
+      "llm_order": 7,
+      "name": "Tetra Tech, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TTEK",
+      "fit_score": 4,
+      "rationale": "Global consulting and engineering firm with a heavy emphasis on water, environment, and energy sectors.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "GCP Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong heritage in investing in UK business services, particularly those with government and utility-facing consultancy arms.",
+      "rank": 12
+    },
+    {
+      "llm_order": 8,
+      "name": "Stantec Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "STN.TO",
+      "fit_score": 4,
+      "rationale": "Strategic ambition to grow European footprint; strong alignment in environmental consulting services.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global mandate suitable for acquiring businesses with significant international footprints in engineering and energy transition.",
+      "rank": 14
+    },
+    {
+      "llm_order": 9,
+      "name": "Jacobs Solutions Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "J",
+      "fit_score": 4,
+      "rationale": "Dominant player in UK critical infrastructure and defence projects, seeking to consolidate expertise.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active investor in UK professional services; known for driving growth through acquisitions in niche engineering markets.",
+      "rank": 16
+    },
+    {
+      "llm_order": 13,
+      "name": "Sweco AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "SWEC-B.ST",
+      "fit_score": 3,
+      "rationale": "Leading European engineering consultancy aiming to increase its market share in the UK.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "High appetite for infrastructure-related professional services and energy transition plays via their European private equity vehicles.",
+      "rank": 18
+    },
+    {
+      "llm_order": 15,
+      "name": "Capita plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 3,
+      "rationale": "Potential bolt-on for their existing public sector and professional services infrastructure.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Montagu Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Pragmatic mid-market investor with a history of acquiring technical service businesses that have distinct market-leading capabilities.",
+      "rank": 20
+    }
+  ]
+}

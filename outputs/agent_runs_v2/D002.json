@@ -1,0 +1,226 @@
+{
+  "deal_id": "D002",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Arla Foods amba",
+      "buyer_type": "Strategic",
+      "country": "Denmark",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Global dairy giant with a strong UK presence, seeking to consolidate market share in branded cheese and spreads.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Pai Partners",
+      "buyer_type": "PE",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Deep sector expertise in European food and consumer goods with a focus on branded products and established supply chains.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Saputo Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "SAP.TO",
+      "fit_score": 5,
+      "rationale": "Leading dairy processor looking to expand international footprint and diversify into European branded cheese.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "CapVest Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist in food and consumer staples consolidation; known for managing branded dairy and food ingredients platforms.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Kerry Group plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "KRZ.L",
+      "fit_score": 4,
+      "rationale": "Strong focus on dairy ingredients and consumer foods, potential for high synergy in R&D and supply chain.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Charterhouse Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong track record in European mid-to-large market buyouts of consumer food businesses requiring operational improvement.",
+      "rank": 6
+    },
+    {
+      "llm_order": 5,
+      "name": "Savencia Fromage & Dairy",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "SAV.PA",
+      "fit_score": 4,
+      "rationale": "International specialty cheese producer looking for scale in the UK retail market.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Well-positioned for taking large UK-listed consumer staples companies private given their extensive experience in public-to-private transactions.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Unilever plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "ULVR.L",
+      "fit_score": 4,
+      "rationale": "Major player in spreads and fats categories; target provides high-margin entry into the cheese segment.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Exponent Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focused on UK consumer businesses with significant brand equity and strong market presence.",
+      "rank": 10
+    },
+    {
+      "llm_order": 7,
+      "name": "Bongrain (Savencia)",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "SAV.PA",
+      "fit_score": 4,
+      "rationale": "Strategic acquisition target for European expansion into UK branded dairy.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active investor in European food and beverage producers with the capability to integrate manufacturing assets.",
+      "rank": 12
+    },
+    {
+      "llm_order": 8,
+      "name": "Lactalis Group",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "World's largest dairy group; target offers significant reach into UK retail distribution.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global presence with specific interest in European food manufacturing and high-margin nutritional ingredients businesses.",
+      "rank": 14
+    },
+    {
+      "llm_order": 9,
+      "name": "Nomad Foods Ltd",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "NOMD",
+      "fit_score": 3,
+      "rationale": "Focused on European frozen food but seeking to diversify into complementary chilled and branded grocery items.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Intermediate Capital Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active mid-market investor with a strong mandate for UK manufacturing and established grocery consumer brands.",
+      "rank": 16
+    },
+    {
+      "llm_order": 10,
+      "name": "Premier Foods plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "PFD.L",
+      "fit_score": 3,
+      "rationale": "UK-centric branded grocery business; could integrate dairy into their wider portfolio of supermarket suppliers.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Bain Capital",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Historically interested in complex corporate carve-outs and public-to-private consumer goods deals in the UK.",
+      "rank": 18
+    },
+    {
+      "llm_order": 11,
+      "name": "Glencore Agriculture (Viterra)",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Extensive upstream dairy exposure; target provides downstream integration into branded consumer goods.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Mid Europa Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Strong focus on food production and retail distribution, often targeting companies with defensible market positions in their niche.",
+      "rank": 20
+    }
+  ]
+}

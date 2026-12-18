@@ -1,0 +1,226 @@
+{
+  "deal_id": "D008",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 2,
+      "name": "Wolters Kluwer N.V.",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "WKL.AS",
+      "fit_score": 5,
+      "rationale": "Global leader in professional information and compliance solutions looking to expand SaaS footprint in regulated sectors.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist software investor with deep experience in compliance and regulatory SaaS businesses, making this a core fit for their strategy.",
+      "rank": 2
+    },
+    {
+      "llm_order": 6,
+      "name": "Informa PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "INF.L",
+      "fit_score": 4,
+      "rationale": "Expanding their intelligence and data services division into the compliance and risk management vertical.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "TA Associates",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record of backing growth-stage software companies in the compliance and risk management space with international expansion mandates.",
+      "rank": 4
+    },
+    {
+      "llm_order": 8,
+      "name": "NAVEX Global",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Leading player in GRC software looking to broaden their UK and European market presence.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Vista Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Aggressive investor in enterprise software and SaaS; they frequently target UK-listed software companies with high recurring revenue.",
+      "rank": 6
+    },
+    {
+      "llm_order": 10,
+      "name": "SAI Global",
+      "buyer_type": "Strategic",
+      "country": "Australia",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Major provider of risk and compliance software looking for inorganic growth in international markets.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Dedicated technology-focused investor with a history of acquiring and professionalizing European software businesses in regulated verticals.",
+      "rank": 8
+    },
+    {
+      "llm_order": 12,
+      "name": "Kape Technologies PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "KAPE.L",
+      "fit_score": 3,
+      "rationale": "Looking to diversify from cybersecurity into broader compliance and software risk management tools.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "IK Investment Partners",
+      "buyer_type": "PE",
+      "country": "Sweden",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Active mid-market investor in the UK with a focus on B2B software and services companies that exhibit strong recurring revenue characteristics.",
+      "rank": 10
+    },
+    {
+      "llm_order": 13,
+      "name": "Relx PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "REL.L",
+      "fit_score": 3,
+      "rationale": "Interested in acquiring proprietary data and analytics platforms within the compliance and legal risk sectors.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Bridgepoint",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Leading European mid-market fund that has targeted several UK-based software platforms for buy-and-build consolidation strategies.",
+      "rank": 12
+    },
+    {
+      "llm_order": 15,
+      "name": "MetricStream Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Industry leader in GRC software, seeking further consolidation of the European compliance market.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "A highly active UK mid-market house that specialises in technology and compliance-driven businesses, often utilizing add-on acquisition strategies.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Capita PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 2,
+      "rationale": "Could integrate the target's compliance suite into their wider portfolio of business outsourcing and managed services.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Summit Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Growth equity firm with a focus on SaaS platforms; they have historically shown interest in taking UK-listed technology assets private.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "SS&C Technologies Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "SSNC",
+      "fit_score": 2,
+      "rationale": "Frequent consolidator of vertical software providers with high recurring revenue.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Warburg Pincus",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Often invests in mature software assets where they can drive significant operational improvement and continued inorganic growth.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Sage Group PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SGE.L",
+      "fit_score": 2,
+      "rationale": "Looking to expand their cloud-based compliance and auditing offerings for corporate customers.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "CapVest",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Known for acquiring companies in essential service sectors, including those with heavy regulatory requirements, to drive consolidation.",
+      "rank": 20
+    }
+  ]
+}

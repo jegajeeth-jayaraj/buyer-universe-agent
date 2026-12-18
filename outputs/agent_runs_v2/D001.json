@@ -1,0 +1,226 @@
+{
+  "deal_id": "D001",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "FIS",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "FIS",
+      "fit_score": 5,
+      "rationale": "Leading global provider of financial services technology looking to expand its capital markets software footprint.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Vista Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist in mission-critical enterprise software with a high concentration of recurring revenue models.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Fiserv, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "FI",
+      "fit_score": 5,
+      "rationale": "Global fintech powerhouse with a consistent strategy of acquiring complementary trading and connectivity solutions.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Thoma Bravo",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Leading software investor with a strong track record of taking public fintech companies private.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Broadridge Financial Solutions, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "BR",
+      "fit_score": 5,
+      "rationale": "High strategic overlap in post-trade and connectivity solutions for capital markets participants.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Hg",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focus on European B2B software and service businesses with high barriers to entry and recurring revenue streams.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "SS&C Technologies Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "SSNC",
+      "fit_score": 5,
+      "rationale": "Aggressive acquirer in the financial software space with a strong focus on investment management and trading systems.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Deep sector expertise in financial technology and trading infrastructure software.",
+      "rank": 8
+    },
+    {
+      "llm_order": 5,
+      "name": "Refinitiv",
+      "buyer_type": "Strategic",
+      "country": "USA/UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Highly relevant as a provider of market data and trading infrastructure seeking to integrate front-end software solutions.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Extensive experience in global financial services and payments software carve-outs and take-privates.",
+      "rank": 10
+    },
+    {
+      "llm_order": 6,
+      "name": "Temenos AG",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "TEMN.SW",
+      "fit_score": 4,
+      "rationale": "Leading banking software provider that would benefit from deeper penetration into capital markets trading connectivity.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Warburg Pincus",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Global mandate with significant experience in capital markets technology and financial infrastructure investment.",
+      "rank": 12
+    },
+    {
+      "llm_order": 9,
+      "name": "London Stock Exchange Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "LSEG.L",
+      "fit_score": 4,
+      "rationale": "Seeking to expand its data and analytics division through the acquisition of high-quality capital markets connectivity software.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large-cap European house capable of complex take-private transactions in the software space.",
+      "rank": 14
+    },
+    {
+      "llm_order": 10,
+      "name": "IHS Markit",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "INFO",
+      "fit_score": 4,
+      "rationale": "Strong fit for integrating trading and connectivity software into their existing financial data and analytics ecosystem.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active investor in the technology sector with a history of acquiring established software platforms.",
+      "rank": 16
+    },
+    {
+      "llm_order": 14,
+      "name": "Intercontinental Exchange",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "ICE",
+      "fit_score": 3,
+      "rationale": "Seeks to broaden its reach across the trade lifecycle, from data provision to execution and connectivity.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "TA Associates",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong focus on growth-oriented financial services software with recurring subscription models.",
+      "rank": 18
+    },
+    {
+      "llm_order": 15,
+      "name": "FactSet Research Systems Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "FDS",
+      "fit_score": 3,
+      "rationale": "Looking to enhance its software integration with investment bank workflows and trade execution connectivity.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Mid-market European specialist with a solid track record of backing UK-headquartered tech companies.",
+      "rank": 20
+    }
+  ]
+}

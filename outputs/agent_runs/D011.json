@@ -1,0 +1,215 @@
+{
+  "deal_id": "D011",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Mondelez International",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "MDLZ",
+      "fit_score": 5,
+      "rationale": "Global snacking giant actively acquiring premium, vertically integrated brands to expand its upscale portfolio.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Lindt & Sprüngli",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "LISN.SW",
+      "fit_score": 5,
+      "rationale": "The leading premium chocolate player with a store-based retail model that would benefit from this brand's UK footprint.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Ferrero Group",
+      "buyer_type": "Strategic",
+      "country": "Italy",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Aggressive acquirer of premium chocolate brands to diversify its confectionery offerings.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "Nestlé",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "NSRGY",
+      "fit_score": 4,
+      "rationale": "Wants to premiumise its confectionery division and capture high-end UK retail traffic.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Hershey Company",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "HSY",
+      "fit_score": 4,
+      "rationale": "Seeking to grow its footprint in the European premium chocolate market.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Barry Callebaut",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "BARN.SW",
+      "fit_score": 4,
+      "rationale": "Leading cocoa manufacturer looking for more direct-to-consumer and retail touchpoints.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "CapVest Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Extensive experience in food and consumer goods buy-and-build strategies.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 4,
+      "rationale": "Mid-market specialist with a focus on retail and consumer brand growth.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "L Catterton",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Consumer-focused private equity firm with strong expertise in scaling premium lifestyle brands.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Tesco",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "TSCO.L",
+      "fit_score": 3,
+      "rationale": "High potential for brand expansion and exclusive retail partnerships via wholesale.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Associated British Foods",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "ABF.L",
+      "fit_score": 3,
+      "rationale": "Already manages high-end food brands and has the scale to manage a vertically integrated retail business.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Pai Partners",
+      "buyer_type": "PE",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialises in consumer food brands and has previously shown interest in the UK retail market.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Exponent Private Equity",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Highly active investor in the UK consumer space with a track record in retail brands.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Bain Capital",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Large-cap fund capable of taking the brand into new international markets.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Marks and Spencer Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "MKS.L",
+      "fit_score": 3,
+      "rationale": "Premium brand alignment; could integrate into their existing high-end food retail operations.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "MidOcean Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Deep experience in consumer products and supply chain optimisation.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": true,
+      "ticker": "CVC.AS",
+      "fit_score": 2,
+      "rationale": "Global powerhouse looking for cash-generative UK retail assets.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Meiji Holdings",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "2269.T",
+      "fit_score": 2,
+      "rationale": "Expansionist Japanese conglomerate looking for premium European confectionery assets.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "TPG Capital",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TPG",
+      "fit_score": 2,
+      "rationale": "Looking for scalable consumer retail businesses in the European market.",
+      "rank": 19
+    }
+  ]
+}

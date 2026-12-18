@@ -1,0 +1,226 @@
+{
+  "deal_id": "D021",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 2,
+      "name": "IMI plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "IMI.L",
+      "fit_score": 5,
+      "rationale": "UK-based industrial engineering group looking to expand its precision power transmission portfolio.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record of acquiring UK-listed industrials and executing carve-outs or take-privates with significant operational improvement potential.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "SKF Group",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "SKF-A.ST",
+      "fit_score": 5,
+      "rationale": "Leading global player in bearings and power transmission looking to integrate high-quality chain products.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Charterhouse Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Mid-market specialist with deep experience in European industrial manufacturing and technical components businesses.",
+      "rank": 4
+    },
+    {
+      "llm_order": 4,
+      "name": "Timken Company",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TKR",
+      "fit_score": 5,
+      "rationale": "Consolidator in the power transmission sector seeking to strengthen its chain and gear offerings.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Highly active in the UK mid-market, focusing on established manufacturing businesses with global footprints and growth potential.",
+      "rank": 6
+    },
+    {
+      "llm_order": 5,
+      "name": "Tsubakimoto Chain Co.",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "6371.T",
+      "fit_score": 4,
+      "rationale": "Global leader in chain manufacturing seeking to expand its European footprint through a strategic acquisition.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Carlyle Group",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Global industrial investment team frequently pursues take-privates of high-quality engineering and industrial component manufacturers.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Regal Rexnord Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "RRX",
+      "fit_score": 4,
+      "rationale": "Significant industry player with deep focus on motion control and power transmission solutions.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "IK Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Pan-European firm with a strong focus on technical industrial products and niche manufacturing sectors.",
+      "rank": 10
+    },
+    {
+      "llm_order": 7,
+      "name": "Flowtech Fluidpower plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "FLO.L",
+      "fit_score": 4,
+      "rationale": "Adjacent industrial engineering space looking to add complementary power transmission products.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Hg",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Experienced in taking industrial businesses private, particularly those with critical, repeatable technical product supply chains.",
+      "rank": 12
+    },
+    {
+      "llm_order": 8,
+      "name": "Spirax Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SPX.L",
+      "fit_score": 4,
+      "rationale": "Diversified industrial engineering group with a history of acquiring high-margin components businesses.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Exponent Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focused on UK mid-market complexity; well-suited for businesses with global operations requiring consolidation or management focus.",
+      "rank": 14
+    },
+    {
+      "llm_order": 13,
+      "name": "Danaher Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "DHR",
+      "fit_score": 3,
+      "rationale": "Acquisitive conglomerate that focuses on technical industrial platforms.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Extensive experience supporting mid-market industrials and engineering firms across their European footprint.",
+      "rank": 16
+    },
+    {
+      "llm_order": 14,
+      "name": "Gates Industrial Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "GTES",
+      "fit_score": 3,
+      "rationale": "Direct player in the power transmission and fluid power space seeking to expand its product breadth.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Apollo Global Management",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Frequently targets undervalued industrial plcs where they can apply their significant operational capabilities to drive margin improvement.",
+      "rank": 18
+    },
+    {
+      "llm_order": 15,
+      "name": "Sandvik AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "SAND.ST",
+      "fit_score": 3,
+      "rationale": "Engineering firm with interest in high-performance industrial components.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Ardian",
+      "buyer_type": "PE",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Large European footprint with an appetite for industrial manufacturing assets that require global cross-selling and supply chain optimization.",
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "deal_id": "D005",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Computershare Limited",
+      "buyer_type": "Strategic",
+      "country": "Australia",
+      "listed": true,
+      "ticker": "CPU.AX",
+      "fit_score": 5,
+      "rationale": "Direct global competitor in share registration with high synergies and potential to consolidate the UK market.",
+      "rank": 1
+    },
+    {
+      "llm_order": 3,
+      "name": "Capita plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 4,
+      "rationale": "Leading UK business process outsourcer with deep existing relationships in the pension and public sector administration space.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 4,
+      "rationale": "Large-scale private equity firm with a history of investing in complex business services and financial infrastructure platforms.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "SS&C Technologies Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "SSNC",
+      "fit_score": 4,
+      "rationale": "Specialist in financial services software and outsourcing; high strategic value in absorbing pension and payment administration.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Software and services focused private equity firm with deep expertise in UK professional services roll-ups.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Broadridge Financial Solutions, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "BR",
+      "fit_score": 4,
+      "rationale": "US leader in shareholder communications and proxy services looking to expand its footprint in international share registration.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global PE firm with extensive experience in the UK business services sector and a large dry-powder capacity for carve-outs.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "TMF Group",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global provider of compliance and administration services; potential to cross-sell to the target's existing corporate client base.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "European-headquartered PE firm with a strong track record in financial services and administrative business platforms.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Aon plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "AON",
+      "fit_score": 3,
+      "rationale": "Strong presence in pension consultancy; acquiring the target would allow for deeper vertical integration in pension administration.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Cerberus Capital Management",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialist in complex corporate turnarounds and financial services businesses with significant historical investment in the UK.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Wilmington plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "WIL.L",
+      "fit_score": 2,
+      "rationale": "Professional services group that could utilise the target to build out a more robust regulatory and administrative compliance suite.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Global PE firm focused on technology and tech-enabled services with the capability to modernize legacy administrative operations.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Marsh McLennan",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "MMC",
+      "fit_score": 2,
+      "rationale": "The parent company of Mercer; strong synergy potential with the target's existing pension administration book.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Global investment firm with a significant focus on business and financial services platforms.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 2,
+      "rationale": "Generalist PE firm with the scale to take a mid-cap UK services business private and implement aggressive efficiency measures.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Baring Private Equity Asia",
+      "buyer_type": "PE",
+      "country": "Hong Kong",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Could be interested in the target's US and UK presence as part of a wider move into global business services.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Experian plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "EXPN.L",
+      "fit_score": 2,
+      "rationale": "Strong data and analytics overlap with the payment and remediation segment of the target company.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 2,
+      "rationale": "UK-focused mid-market PE firm with an active history in purchasing and consolidating UK professional services firms.",
+      "rank": 19
+    }
+  ]
+}

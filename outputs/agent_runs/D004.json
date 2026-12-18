@@ -1,0 +1,226 @@
+{
+  "deal_id": "D004",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Electronic Arts Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "EA",
+      "fit_score": 5,
+      "rationale": "Global leader in racing games looking to consolidate market share and IP dominance.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Take-Two Interactive Software, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TTWO",
+      "fit_score": 5,
+      "rationale": "Strong interest in expanding their sports and racing portfolio to complement 2K franchises.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Ubisoft Entertainment SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "UBI.PA",
+      "fit_score": 4,
+      "rationale": "Seeking to bolster their racing capabilities in the open-world and simulation genres.",
+      "rank": 3
+    },
+    {
+      "llm_order": 4,
+      "name": "Embracer Group AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "EMBRAC-B.ST",
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer of gaming studios looking for high-margin IP and development capacity.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "Activision Blizzard, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ATVI",
+      "fit_score": 4,
+      "rationale": "Strategy to diversify into specialized racing niches to leverage their massive distribution infrastructure.",
+      "rank": 5
+    },
+    {
+      "llm_order": 6,
+      "name": "Tencent Holdings Ltd",
+      "buyer_type": "Strategic",
+      "country": "China",
+      "listed": true,
+      "ticker": "0700.HK",
+      "fit_score": 4,
+      "rationale": "Ongoing global acquisition strategy to secure high-quality UK development talent and established IP.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Sony Group Corporation",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "SONY",
+      "fit_score": 4,
+      "rationale": "Strengthening the PlayStation Studios pipeline with top-tier racing expertise.",
+      "rank": 7
+    },
+    {
+      "llm_order": 8,
+      "name": "Microsoft Corporation",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "MSFT",
+      "fit_score": 4,
+      "rationale": "Expanding Xbox Game Studios content, specifically regarding high-performance automotive simulation.",
+      "rank": 8
+    },
+    {
+      "llm_order": 9,
+      "name": "Capcom Co., Ltd.",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "9697.T",
+      "fit_score": 3,
+      "rationale": "Strategic expansion to diversify beyond core action-adventure titles into sports and racing.",
+      "rank": 9
+    },
+    {
+      "llm_order": 10,
+      "name": "Nexon Co., Ltd.",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "3659.T",
+      "fit_score": 3,
+      "rationale": "Acquisition-led growth strategy focused on acquiring proven western development studios.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "NetEase, Inc.",
+      "buyer_type": "Strategic",
+      "country": "China",
+      "listed": true,
+      "ticker": "NTES",
+      "fit_score": 3,
+      "rationale": "Expanding international footprint with established racing IP and experienced development teams.",
+      "rank": 11
+    },
+    {
+      "llm_order": 12,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 3,
+      "rationale": "Active investor in media and technology with a track record of scaling profitable software businesses.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 3,
+      "rationale": "Interest in high-margin digital content providers with strong recurring revenue potential.",
+      "rank": 13
+    },
+    {
+      "llm_order": 14,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialist in software and technology buyouts with a focus on high EBITDA margin entities.",
+      "rank": 14
+    },
+    {
+      "llm_order": 15,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "European mid-market firm seeking to build a platform in the high-growth gaming sector.",
+      "rank": 15
+    },
+    {
+      "llm_order": 16,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 2,
+      "rationale": "Focus on high-quality assets with clear growth trajectories in the interactive media space.",
+      "rank": 16
+    },
+    {
+      "llm_order": 17,
+      "name": "Exponent Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Strong expertise in UK consumer businesses and platform-building strategies.",
+      "rank": 17
+    },
+    {
+      "llm_order": 18,
+      "name": "Warburg Pincus LLC",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Global PE firm with significant history of investing in digital media and technology platforms.",
+      "rank": 18
+    },
+    {
+      "llm_order": 19,
+      "name": "Providence Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Dedicated focus on media, communications, and information sectors with significant gaming experience.",
+      "rank": 19
+    },
+    {
+      "llm_order": 20,
+      "name": "Searchlight Capital Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Opportunities to take profitable gaming companies private and accelerate international expansion.",
+      "rank": 20
+    }
+  ]
+}

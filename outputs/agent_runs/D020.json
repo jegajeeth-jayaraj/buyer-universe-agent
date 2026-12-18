@@ -1,0 +1,215 @@
+{
+  "deal_id": "D020",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "WSP Global Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "WSP.TO",
+      "fit_score": 5,
+      "rationale": "Global leader in engineering consultancy seeking to bolster UK energy transition and rail advisory capabilities.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "RSK Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Highly acquisitive environmental consultancy platform; a strong fit for geographical and service line expansion.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "AtkinsRéalis",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "ATRL.TO",
+      "fit_score": 5,
+      "rationale": "Direct competitor in UK infrastructure, rail, and nuclear energy advisory sectors.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "AECOM",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ACM",
+      "fit_score": 4,
+      "rationale": "Major engineering firm looking to deepen its presence in UK public sector and defense infrastructure.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Arcadis NV",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "ARCAD.AS",
+      "fit_score": 4,
+      "rationale": "Strong focus on environmental sustainability and energy transition projects globally.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Tetra Tech, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TTEK",
+      "fit_score": 4,
+      "rationale": "Global consulting and engineering firm with a heavy emphasis on water, environment, and energy sectors.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "Stantec Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "STN.TO",
+      "fit_score": 4,
+      "rationale": "Strategic ambition to grow European footprint; strong alignment in environmental consulting services.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Jacobs Solutions Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "J",
+      "fit_score": 4,
+      "rationale": "Dominant player in UK critical infrastructure and defence projects, seeking to consolidate expertise.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Trilantic Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Mid-market private equity firm with experience in business services and industrial consultancy platforms.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active investor in UK professional services businesses requiring capital for consolidation.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 3,
+      "rationale": "Expertise in scaling medium-sized consultancy businesses through buy-and-build strategies.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Sweco AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": true,
+      "ticker": "SWEC-B.ST",
+      "fit_score": 3,
+      "rationale": "Leading European engineering consultancy aiming to increase its market share in the UK.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "High-profile UK mid-market investor with a strong track record in engineering and technical services.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Capita plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 3,
+      "rationale": "Potential bolt-on for their existing public sector and professional services infrastructure.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Wood Group (John Wood Group PLC)",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "WG.L",
+      "fit_score": 3,
+      "rationale": "Aligns with their ongoing transition away from traditional oil/gas towards energy transition and engineering.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "Aurelius Equity Opportunities",
+      "buyer_type": "PE",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "AR4.DE",
+      "fit_score": 2,
+      "rationale": "Specialises in carving out niche business units and scaling professional services groups.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Strong focus on B2B services with high barriers to entry and strong regulatory tailwinds.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Ramboll Group A/S",
+      "buyer_type": "Strategic",
+      "country": "Denmark",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Large European consultancy that could use a UK platform to expand into the rail and defence markets.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Genuit Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "GEN.L",
+      "fit_score": 2,
+      "rationale": "Focus on sustainable building products and infrastructure which complements the niche engineering segment.",
+      "rank": 19
+    }
+  ]
+}

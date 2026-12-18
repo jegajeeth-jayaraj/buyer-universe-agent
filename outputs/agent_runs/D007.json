@@ -1,0 +1,215 @@
+{
+  "deal_id": "D007",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 2,
+      "name": "Cencora, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "COR",
+      "fit_score": 5,
+      "rationale": "Global pharmaceutical services giant seeking to expand its international specialty and clinical trial distribution footprint.",
+      "rank": 1
+    },
+    {
+      "llm_order": 3,
+      "name": "Inizio",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "A leading provider of healthcare commercialization services looking to build out its clinical and product supply capabilities.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Thermo Fisher Scientific Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "TMO",
+      "fit_score": 4,
+      "rationale": "Significant player in clinical trial supply chain management through its Patheon business, seeking further niche specialty medicine exposure.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "Catalent, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "CTLT",
+      "fit_score": 4,
+      "rationale": "Extensive presence in drug development and clinical supply services, providing logical synergies with the target's operational model.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Parexel International Corporation",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Large-scale CRO looking to integrate end-to-end clinical trial services, including specialized supply and logistics.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "IQVIA Holdings Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "IQV",
+      "fit_score": 4,
+      "rationale": "Global leader in clinical research services aiming to consolidate the supply chain segment for difficult-to-source medicines.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "Carlyle Group Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "CG",
+      "fit_score": 4,
+      "rationale": "Strong track record of healthcare services consolidation and platform building for specialty pharma platforms.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 4,
+      "rationale": "Actively seeking to deploy capital into high-margin, scalable European healthcare services providers.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Generalist private equity firm with significant interest in the UK healthcare and life sciences services sector.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Marken",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global supply chain leader in the clinical trials space; acquisition would create a vertical powerhouse.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Evotec SE",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "EVT.DE",
+      "fit_score": 3,
+      "rationale": "Integrated drug discovery and development services provider seeking to expand its specialized medicine distribution capabilities.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Icon plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "ICLR",
+      "fit_score": 3,
+      "rationale": "Global CRO looking to add value-added services such as unlicensed medicine procurement to its existing trial management portfolio.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 3,
+      "rationale": "UK-based private equity with a long history of investing in healthcare and clinical supply platform companies.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Highly active global investor in pharma services, looking for international growth opportunities in specialty segments.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Medline Industries, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Expanding distribution and supply chain capabilities internationally to support its diverse hospital customer base.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "Udg Healthcare plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Focus on healthcare commercialization and clinical supply; acquisition would significantly deepen niche medicine offering.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 2,
+      "rationale": "Targeting high-growth life sciences infrastructure and services companies for its private equity portfolio.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "AmerisourceBergen (now Cencora)",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "COR",
+      "fit_score": 2,
+      "rationale": "Seeking further international growth to compete with global distributors in specialty pharmaceutical access.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Generalist mid-market private equity firm with experience in European pharma service roll-up strategies.",
+      "rank": 19
+    }
+  ]
+}

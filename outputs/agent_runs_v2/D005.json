@@ -1,0 +1,226 @@
+{
+  "deal_id": "D005",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Computershare Limited",
+      "buyer_type": "Strategic",
+      "country": "Australia",
+      "listed": true,
+      "ticker": "CPU.AX",
+      "fit_score": 5,
+      "rationale": "Direct global competitor in share registration with high synergies and potential to consolidate the UK market.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Hg",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Deep expertise in B2B technology and business services with a specific focus on high-margin, recurring revenue software-led administrative services.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Capita plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 4,
+      "rationale": "Leading UK business process outsourcer with deep existing relationships in the pension and public sector administration space.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Proven track record of taking large UK-listed business services firms private and scaling them internationally.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "SS&C Technologies Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "SSNC",
+      "fit_score": 4,
+      "rationale": "Specialist in financial services software and outsourcing; high strategic value in absorbing pension and payment administration.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong heritage in business and professional services with an affinity for firms with complex, high-moat administration businesses.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Broadridge Financial Solutions, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "BR",
+      "fit_score": 4,
+      "rationale": "US leader in shareholder communications and proxy services looking to expand its footprint in international share registration.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Astorg",
+      "buyer_type": "PE",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focus on mid-to-large cap niche services businesses with high barriers to entry and strong recurring revenue profiles.",
+      "rank": 8
+    },
+    {
+      "llm_order": 9,
+      "name": "TMF Group",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global provider of compliance and administration services; potential to cross-sell to the target's existing corporate client base.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong focus on the intersection of fintech and administrative services; has the capability to accelerate the US expansion strategy.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "Aon plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "AON",
+      "fit_score": 3,
+      "rationale": "Strong presence in pension consultancy; acquiring the target would allow for deeper vertical integration in pension administration.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Experienced in consolidating fragmented professional services markets and managing highly regulated UK businesses.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Wilmington plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "WIL.L",
+      "fit_score": 2,
+      "rationale": "Professional services group that could utilise the target to build out a more robust regulatory and administrative compliance suite.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Significant interest in technology-enabled services and administrative platforms; capable of executing a public-to-private transaction.",
+      "rank": 14
+    },
+    {
+      "llm_order": 15,
+      "name": "Marsh McLennan",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "MMC",
+      "fit_score": 2,
+      "rationale": "The parent company of Mercer; strong synergy potential with the target's existing pension administration book.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Well-established mid-market player with deep knowledge of UK-listed professional services firms and sector consolidation.",
+      "rank": 16
+    },
+    {
+      "llm_order": 19,
+      "name": "Experian plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "EXPN.L",
+      "fit_score": 2,
+      "rationale": "Strong data and analytics overlap with the payment and remediation segment of the target company.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Extensive experience in financial technology and services; often targets companies with strong international growth potential.",
+      "rank": 18
+    },
+    {
+      "llm_order": 10,
+      "name": "Montagu Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Successful history of investing in European business services firms that provide critical outsourced infrastructure to large corporates.",
+      "rank": 19
+    },
+    {
+      "llm_order": 4,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 4,
+      "rationale": "Large-scale private equity firm with a history of investing in complex business services and financial infrastructure platforms.",
+      "rank": 20
+    }
+  ]
+}

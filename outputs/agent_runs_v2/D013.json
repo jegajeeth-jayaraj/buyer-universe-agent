@@ -1,0 +1,226 @@
+{
+  "deal_id": "D013",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Keysight Technologies, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "KEYS",
+      "fit_score": 5,
+      "rationale": "Direct competitor in electronic design and test with strong appetite for network assurance software expansion.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Vista Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist in enterprise software and network technology; highly experienced in taking public software companies private.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Viavi Solutions Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "VIAV",
+      "fit_score": 5,
+      "rationale": "Major global player in network testing and optical security, highly complementary product portfolio.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Thoma Bravo",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Extensive experience in software and network infrastructure assets with a track record of operational improvement in listed technology firms.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "EXFO Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist in fiber optic and high-speed network testing; merger would create a dominant market leader.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focus on technology and tech-enabled services; frequently targets network testing and assurance software businesses.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "Rohde & Schwarz GmbH & Co. KG",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Leading private European player in wireless communications and test measurement; strong vertical integration potential.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "European leader in B2B software and service businesses with high recurring revenue, typical for network assurance platforms.",
+      "rank": 8
+    },
+    {
+      "llm_order": 5,
+      "name": "Anritsu Corporation",
+      "buyer_type": "Strategic",
+      "country": "Japan",
+      "listed": true,
+      "ticker": "6754.T",
+      "fit_score": 4,
+      "rationale": "Significant Japanese presence in telecom test sets, looking to expand share in western software-defined network assurance.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "KKR & Co.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Large-scale appetite for complex telecommunications technology assets and a global infrastructure platform to support acquisitions.",
+      "rank": 10
+    },
+    {
+      "llm_order": 6,
+      "name": "Fortive Corporation",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "FTV",
+      "fit_score": 4,
+      "rationale": "Industrial technology conglomerate that frequently acquires niche instrumentation and measurement hardware businesses.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active European sponsor with a history of acquiring technology-driven infrastructure providers and carving out or taking private UK-listed entities.",
+      "rank": 12
+    },
+    {
+      "llm_order": 7,
+      "name": "Ametek, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "AME",
+      "fit_score": 4,
+      "rationale": "Serial acquirer in the electronic instruments sector with capacity to fold in high-margin testing business units.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Vector Capital",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Niche focus on technology companies, often targeting firms with a combination of hardware and software revenue streams.",
+      "rank": 14
+    },
+    {
+      "llm_order": 11,
+      "name": "Teledyne Technologies Incorporated",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "TDY",
+      "fit_score": 3,
+      "rationale": "Strong expertise in high-end instrumentation and communications hardware integration.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global firm with a strong sector team focused on tech and telecom, capable of integrating the business into a broader tech portfolio.",
+      "rank": 16
+    },
+    {
+      "llm_order": 12,
+      "name": "Accenture plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "ACN",
+      "fit_score": 3,
+      "rationale": "Large consulting firm seeking to build deeper proprietary automation and assurance tooling for network clients.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Montagu Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Mid-market specialist with a strong presence in mission-critical software and technology, suitable for this business scale.",
+      "rank": 18
+    },
+    {
+      "llm_order": 13,
+      "name": "Cisco Systems, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "CSCO",
+      "fit_score": 3,
+      "rationale": "Network equipment giant that could acquire the target to bolster internal network diagnostic and automation capabilities.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Warburg Pincus",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Long-term investor in technology and network infrastructure, frequently backing management teams to drive growth in US/Asian markets.",
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "deal_id": "D022",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Schneider Electric SE",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "SU.PA",
+      "fit_score": 5,
+      "rationale": "Global leader in energy management looking to expand its sustainability consulting services in the UK market.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Centrica plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CNA.L",
+      "fit_score": 5,
+      "rationale": "Seeking to bolster its business energy division with higher-margin advisory and decarbonization capabilities.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "ENGIE SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "ENGI.PA",
+      "fit_score": 5,
+      "rationale": "Active acquirer of energy consultancy firms to support corporate clients' transition to net-zero.",
+      "rank": 3
+    },
+    {
+      "llm_order": 4,
+      "name": "E.ON SE",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "EOAN.DE",
+      "fit_score": 4,
+      "rationale": "Expanding its portfolio of B2B energy services and sustainable infrastructure advisory.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong track record in the UK business services and advisory sector with a focus on ESG-led businesses.",
+      "rank": 5
+    },
+    {
+      "llm_order": 6,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 4,
+      "rationale": "Active mid-market investor seeking to build scale in the resilient energy advisory space.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Accenture plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "ACN",
+      "fit_score": 4,
+      "rationale": "Targeting sustainability consulting expansion to address growing demand for carbon accounting and reporting.",
+      "rank": 7
+    },
+    {
+      "llm_order": 8,
+      "name": "WSP Global Inc.",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "WSP.TO",
+      "fit_score": 4,
+      "rationale": "Expanding their environmental and energy consulting division to provide end-to-end decarbonization solutions.",
+      "rank": 8
+    },
+    {
+      "llm_order": 9,
+      "name": "Aramark",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "ARMK",
+      "fit_score": 3,
+      "rationale": "Looking to integrate energy management into its broader facilities management offering for UK clients.",
+      "rank": 9
+    },
+    {
+      "llm_order": 10,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focus on high-quality B2B services firms with recurring revenue models.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "Capita plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 3,
+      "rationale": "Looking for niche advisory assets to improve portfolio margins and ESG credentials.",
+      "rank": 11
+    },
+    {
+      "llm_order": 12,
+      "name": "DNV AS",
+      "buyer_type": "Strategic",
+      "country": "Norway",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Leading expert in energy certification and advisory looking for further UK footprint.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Mid-market specialist looking for strong cash flow generative platforms in business services.",
+      "rank": 13
+    },
+    {
+      "llm_order": 14,
+      "name": "Intertek Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "ITRK.L",
+      "fit_score": 3,
+      "rationale": "Expanding the sustainability assurance and advisory services for corporate energy users.",
+      "rank": 14
+    },
+    {
+      "llm_order": 15,
+      "name": "Livingbridge",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focused on investing in UK SMEs within the professional services sector.",
+      "rank": 15
+    },
+    {
+      "llm_order": 16,
+      "name": "RSK Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Aggressive acquirer in the environmental and energy advisory space.",
+      "rank": 16
+    },
+    {
+      "llm_order": 17,
+      "name": "Johnson Controls International plc",
+      "buyer_type": "Strategic",
+      "country": "Ireland",
+      "listed": true,
+      "ticker": "JCI",
+      "fit_score": 3,
+      "rationale": "Enhancing their sustainable building solutions with energy advisory services for corporate clients.",
+      "rank": 17
+    },
+    {
+      "llm_order": 18,
+      "name": "3i Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "III.L",
+      "fit_score": 2,
+      "rationale": "Looking for scale and growth in the energy transition space.",
+      "rank": 18
+    },
+    {
+      "llm_order": 19,
+      "name": "Bureau Veritas SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "BVI.PA",
+      "fit_score": 2,
+      "rationale": "Seeking to build out its sustainability consultancy capabilities in Western Europe.",
+      "rank": 19
+    },
+    {
+      "llm_order": 20,
+      "name": "LDC",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Experienced in supporting the growth of mid-market business services and professional consultancy firms.",
+      "rank": 20
+    }
+  ]
+}

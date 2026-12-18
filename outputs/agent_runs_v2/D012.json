@@ -1,0 +1,226 @@
+{
+  "deal_id": "D012",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "DHL Group",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "DPW.DE",
+      "fit_score": 5,
+      "rationale": "Global leader in contract logistics looking to consolidate UK market share and expand e-commerce fulfilment capabilities.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "EPI-Q (formerly EQT Partners)",
+      "buyer_type": "PE",
+      "country": "Sweden",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record in European logistics infrastructure and value-add services; deep expertise in managing complex contract logistics assets.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "GXO Logistics",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "GXO",
+      "fit_score": 5,
+      "rationale": "Pure-play contract logistics leader with a strong appetite for scaling UK warehousing and automated fulfilment operations.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Significant capital capacity for public-to-private transactions of this size in the UK logistics space.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Kuehne + Nagel International AG",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "KNIN.SW",
+      "fit_score": 4,
+      "rationale": "High-tier global logistics player seeking to deepen UK contract logistics density and service offerings for industrial clients.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Active investor in UK-listed companies with a focus on business services and supply chain efficiency.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "CEVA Logistics",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "A subsidiary of CMA CGM, aggressively expanding their contract logistics footprint globally including the UK market.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Specialist in European mid-to-large cap buyouts; has previously demonstrated interest in transport and logistics services.",
+      "rank": 8
+    },
+    {
+      "llm_order": 5,
+      "name": "DSV A/S",
+      "buyer_type": "Strategic",
+      "country": "Denmark",
+      "listed": true,
+      "ticker": "DSV.CO",
+      "fit_score": 4,
+      "rationale": "Serial acquirer in the logistics space that prioritises network expansion and service integration across the UK/Europe.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Expertise in complex operational turnarounds and long-term contract-based businesses, ideal for public-sector logistics portfolios.",
+      "rank": 10
+    },
+    {
+      "llm_order": 6,
+      "name": "XPO, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "XPO",
+      "fit_score": 4,
+      "rationale": "Focused on European transport and logistics growth, aligning well with the target's warehousing and fulfilment specialisation.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Blackstone",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer of logistics-heavy portfolios and infrastructure to capture e-commerce growth tailwinds.",
+      "rank": 12
+    },
+    {
+      "llm_order": 8,
+      "name": "Balfour Beatty plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BBY.L",
+      "fit_score": 3,
+      "rationale": "Interested in logistics and infrastructure services integration to support their wider defence and industrial operational needs.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focus on high-quality, tech-enabled services; potential to digitalize the fulfillment and warehousing operations of the target.",
+      "rank": 14
+    },
+    {
+      "llm_order": 11,
+      "name": "DB Schenker",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Significant presence in contract logistics looking to strengthen the UK domestic warehousing and fulfilment node.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Charterhouse Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Established UK-centric investor with a strong history of investing in service-based logistics and transport providers.",
+      "rank": 16
+    },
+    {
+      "llm_order": 14,
+      "name": "Logista",
+      "buyer_type": "Strategic",
+      "country": "Spain",
+      "listed": true,
+      "ticker": "LOG.MC",
+      "fit_score": 3,
+      "rationale": "European logistics distribution specialist looking to expand its footprint in value-added warehousing and e-commerce.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "TowerBrook Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Experienced in taking established UK firms private and restructuring core contract logistics operations for better margins.",
+      "rank": 18
+    },
+    {
+      "llm_order": 15,
+      "name": "Geodis",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global contract logistics player aiming to increase its service density in major European markets like the UK.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Triton Partners",
+      "buyer_type": "PE",
+      "country": "Germany",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specializes in industrial services and logistics; highly capable of managing the asset-heavy nature of warehousing contracts.",
+      "rank": 20
+    }
+  ]
+}

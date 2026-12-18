@@ -1,0 +1,215 @@
+{
+  "deal_id": "D008",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 2,
+      "name": "Wolters Kluwer N.V.",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "WKL.AS",
+      "fit_score": 5,
+      "rationale": "Global leader in professional information and compliance solutions looking to expand SaaS footprint in regulated sectors.",
+      "rank": 1
+    },
+    {
+      "llm_order": 3,
+      "name": "Main Capital Partners",
+      "buyer_type": "PE",
+      "country": "Netherlands",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Specialist software investor with a deep portfolio of European GRC and compliance software assets.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Francisco Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Highly active technology-focused private equity firm with experience in scaling compliance and audit SaaS platforms.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "Vista Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Major global software investor with an appetite for businesses with high recurring revenue and strong EBITDA margins.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Informa PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "INF.L",
+      "fit_score": 4,
+      "rationale": "Expanding their intelligence and data services division into the compliance and risk management vertical.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Leading European investor in B2B software with a specific focus on mission-critical compliance applications.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "NAVEX Global",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Leading player in GRC software looking to broaden their UK and European market presence.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Thoma Bravo",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Aggressive software-focused private equity firm that targets established players in the regulatory software space.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "SAI Global",
+      "buyer_type": "Strategic",
+      "country": "Australia",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Major provider of risk and compliance software looking for inorganic growth in international markets.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Frequent investor in mid-market software companies that exhibit strong recurring revenue characteristics.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Kape Technologies PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "KAPE.L",
+      "fit_score": 3,
+      "rationale": "Looking to diversify from cybersecurity into broader compliance and software risk management tools.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Relx PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "REL.L",
+      "fit_score": 3,
+      "rationale": "Interested in acquiring proprietary data and analytics platforms within the compliance and legal risk sectors.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Bowmark Capital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "UK-focused mid-market investor with a strong track record in technology and business services.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "MetricStream Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Industry leader in GRC software, seeking further consolidation of the European compliance market.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Capita PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CPI.L",
+      "fit_score": 2,
+      "rationale": "Could integrate the target's compliance suite into their wider portfolio of business outsourcing and managed services.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "Bridgepoint Group PLC",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 2,
+      "rationale": "Large-cap private equity firm with a history of backing software businesses and scaling them internationally.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "SS&C Technologies Holdings, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "SSNC",
+      "fit_score": 2,
+      "rationale": "Frequent consolidator of vertical software providers with high recurring revenue.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Triton Partners",
+      "buyer_type": "PE",
+      "country": "Sweden",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "European investor focusing on businesses with operational improvement potential in industrial and service sectors.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "Sage Group PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SGE.L",
+      "fit_score": 2,
+      "rationale": "Looking to expand their cloud-based compliance and auditing offerings for corporate customers.",
+      "rank": 19
+    }
+  ]
+}

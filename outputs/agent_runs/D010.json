@@ -1,0 +1,215 @@
+{
+  "deal_id": "D010",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 2,
+      "name": "Gateley (Holdings) plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "GTLY.L",
+      "fit_score": 4,
+      "rationale": "Consolidator in the UK legal sector focused on diversified business services and professional advice.",
+      "rank": 1
+    },
+    {
+      "llm_order": 3,
+      "name": "Knights Group Holdings plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "KGH.L",
+      "fit_score": 4,
+      "rationale": "High-growth UK legal professional services firm looking to scale national footprint.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Lexitas",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "US-based legal services provider backed by PE looking to expand international capabilities into the UK.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Active investor in professional services and business services with a track record of supporting consolidation.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong focus on B2B professional services and tech-enabled service businesses.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Mid-market investor with deep experience in European professional services buyouts.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "Ernst & Young LLP",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Big Four firm aggressively expanding into legal and managed service offerings for corporate clients.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "PwC LLP",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strategic interest in expanding integrated legal and consulting services to existing corporate base.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Deloitte LLP",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Significant player in the alternative legal services market, looking for scale and geographical reach.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "KPMG LLP",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Growing focus on legal managed services to drive cross-selling opportunities across business units.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global PE firm with capacity to take public companies private and drive long-term value in the legal services sector.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": true,
+      "ticker": "CVC.AS",
+      "fit_score": 3,
+      "rationale": "Large-cap PE firm with the financial capability to acquire a platform of this scale for European consolidation.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "Thomson Reuters Corporation",
+      "buyer_type": "Strategic",
+      "country": "Canada",
+      "listed": true,
+      "ticker": "TRI.TO",
+      "fit_score": 3,
+      "rationale": "Dominant player in the legal tech space looking to integrate managed legal services with their software offerings.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Wolters Kluwer N.V.",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "WKL.AS",
+      "fit_score": 3,
+      "rationale": "European information and professional services leader seeking to deepen their reach into international legal advisory.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Proven capability in scaling business services platforms across multiple international jurisdictions.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 3,
+      "rationale": "Experienced in middle-market investments, particularly in sectors with strong recurring B2B revenue streams.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Montagu Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Active in complex professional services transactions requiring consolidation and operational optimization.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "Intermediate Capital Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "ICP.L",
+      "fit_score": 2,
+      "rationale": "Flexible capital solutions provider that could support a management buyout or public-to-private transaction.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 2,
+      "rationale": "Strong interest in high-margin business services platforms with global potential.",
+      "rank": 19
+    }
+  ]
+}

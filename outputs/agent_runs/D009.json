@@ -1,0 +1,215 @@
+{
+  "deal_id": "D009",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Informa PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "INF.L",
+      "fit_score": 5,
+      "rationale": "Leading global B2B events company looking to expand its retail and technology portfolio through bolt-on acquisitions.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "RELX PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "REL.L",
+      "fit_score": 5,
+      "rationale": "Strong focus on high-growth exhibitions and data-driven events; highly synergistic with existing operations.",
+      "rank": 2
+    },
+    {
+      "llm_order": 4,
+      "name": "Ascential plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "ASCL.L",
+      "fit_score": 4,
+      "rationale": "Strong overlap in technology and retail intelligence, providing opportunities for content-led event growth.",
+      "rank": 3
+    },
+    {
+      "llm_order": 5,
+      "name": "Blackstone Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "BX",
+      "fit_score": 4,
+      "rationale": "Active investor in the events and exhibition sector with a track record of backing large platform plays.",
+      "rank": 4
+    },
+    {
+      "llm_order": 6,
+      "name": "Providence Equity Partners",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Historically aggressive in acquiring B2B event assets to consolidate market share.",
+      "rank": 5
+    },
+    {
+      "llm_order": 7,
+      "name": "Charterhouse Capital Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Mid-market focus in Europe with a strong interest in business services and trade exhibitions.",
+      "rank": 6
+    },
+    {
+      "llm_order": 8,
+      "name": "Exponor",
+      "buyer_type": "Strategic",
+      "country": "Portugal",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "International trade fair organiser looking for an established UK platform to access new markets.",
+      "rank": 7
+    },
+    {
+      "llm_order": 9,
+      "name": "Clarion Events",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Highly acquisitive UK-based events business looking to broaden its reach into specific retail verticals.",
+      "rank": 8
+    },
+    {
+      "llm_order": 10,
+      "name": "Kohlberg Kravis Roberts & Co.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": true,
+      "ticker": "KKR",
+      "fit_score": 3,
+      "rationale": "Global fund capable of acquiring medium-sized exhibition assets to fold into larger portfolio companies.",
+      "rank": 9
+    },
+    {
+      "llm_order": 11,
+      "name": "Tarsus Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Established event player with a focus on growing international reach through acquisitions.",
+      "rank": 10
+    },
+    {
+      "llm_order": 12,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focus on high-margin B2B services, potentially interested in technology-aligned exhibition businesses.",
+      "rank": 11
+    },
+    {
+      "llm_order": 13,
+      "name": "Comexposium",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "European leader in event organisation looking for entry into the UK market.",
+      "rank": 12
+    },
+    {
+      "llm_order": 14,
+      "name": "GL Events",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "GLO.PA",
+      "fit_score": 2,
+      "rationale": "Vertically integrated events company that could use this to drive volume across its services.",
+      "rank": 13
+    },
+    {
+      "llm_order": 15,
+      "name": "Bridgepoint Group plc",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BPTY.L",
+      "fit_score": 2,
+      "rationale": "Mid-market fund with extensive experience in growing UK-based service-oriented companies.",
+      "rank": 14
+    },
+    {
+      "llm_order": 16,
+      "name": "Reed Exhibitions",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "A division of RELX; would integrate well into their existing exhibition operations.",
+      "rank": 15
+    },
+    {
+      "llm_order": 17,
+      "name": "BC Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Looking for scale and predictable cash flows in the B2B media and events space.",
+      "rank": 16
+    },
+    {
+      "llm_order": 18,
+      "name": "Deutsche Messe AG",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Large exhibition operator seeking to diversify its geographical footprint into the UK.",
+      "rank": 17
+    },
+    {
+      "llm_order": 19,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Large-cap private equity firm focused on platform creation in the B2B services sector.",
+      "rank": 18
+    },
+    {
+      "llm_order": 20,
+      "name": "MCH Group",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "International live marketing and exhibition specialist looking to strengthen its UK presence.",
+      "rank": 19
+    }
+  ]
+}

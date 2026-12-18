@@ -1,0 +1,226 @@
+{
+  "deal_id": "D006",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Catalent, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "CTLT",
+      "fit_score": 5,
+      "rationale": "Leading global CDMO seeking to expand specialized drug delivery capabilities, particularly in respiratory inhalants.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "EQT Partners",
+      "buyer_type": "PE",
+      "country": "Sweden",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record in European healthcare services and contract manufacturing with significant capital to support buy-and-build strategies.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Lonza Group AG",
+      "buyer_type": "Strategic",
+      "country": "Switzerland",
+      "listed": true,
+      "ticker": "LONN.SW",
+      "fit_score": 5,
+      "rationale": "A global leader in biopharma manufacturing looking to broaden its respiratory and inhaled delivery portfolio.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "CVC Capital Partners",
+      "buyer_type": "PE",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Extensive experience in taking European healthcare businesses private and scaling contract development and manufacturing organizations.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Thermo Fisher Scientific Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "TMO",
+      "fit_score": 5,
+      "rationale": "Active consolidator in the CDMO space, capable of integrating specialized inhaled drug manufacturing into their broad service offering.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "A leading European mid-to-large cap firm with a dedicated healthcare team and specific interest in pharmaceutical outsourcing.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "Recipharm AB",
+      "buyer_type": "Strategic",
+      "country": "Sweden",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "European-based CDMO with a focus on specialized manufacturing, aiming to enhance their inhalation technology presence.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "BC Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Proven capability in public-to-private transactions for UK-listed companies in defensible sectors like pharma CDMOs.",
+      "rank": 8
+    },
+    {
+      "llm_order": 5,
+      "name": "AptarGroup, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "ATR",
+      "fit_score": 4,
+      "rationale": "Strong focus on drug delivery systems; acquiring a development-led CDMO integrates their device business with formulation capabilities.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Long-standing investment history in the pharmaceutical and healthcare space across European research and manufacturing assets.",
+      "rank": 10
+    },
+    {
+      "llm_order": 6,
+      "name": "Patheon (Thermo Fisher Scientific)",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "As a primary CDMO division, acquiring the target provides significant synergy in pharmaceutical product lifecycle management.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "KKR & Co.",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global leader in healthcare investment with the ability to leverage cross-border expertise for CDMO platform expansions.",
+      "rank": 12
+    },
+    {
+      "llm_order": 11,
+      "name": "Boehringer Ingelheim",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Major player in respiratory medicine; acquiring a specialist CDMO secures supply chain and development capacity.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Apax Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focus on high-growth healthcare technology and manufacturing assets, suitable for the complex nature of inhaled medicine development.",
+      "rank": 14
+    },
+    {
+      "llm_order": 12,
+      "name": "GSK plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "GSK.L",
+      "fit_score": 3,
+      "rationale": "Deep legacy in respiratory drug development; integration would internalize R&D and manufacturing for key inhalation franchises.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specializes in the European mid-market, particularly well-positioned to acquire UK-listed niche healthcare manufacturing players.",
+      "rank": 16
+    },
+    {
+      "llm_order": 13,
+      "name": "AstraZeneca plc",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "AZN.L",
+      "fit_score": 3,
+      "rationale": "Expanding respiratory medicine portfolio aligns with the acquisition of external technical capability in inhalation manufacturing.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Hg Capital",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Strong focus on mission-critical B2B services, including those supporting pharmaceutical pipelines and R&D operations.",
+      "rank": 18
+    },
+    {
+      "llm_order": 14,
+      "name": "West Pharmaceutical Services, Inc.",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "WST",
+      "fit_score": 3,
+      "rationale": "Focus on high-value drug delivery and containment; synergistic with the target's device and formulation expertise.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Active investor in specialized pharma service providers globally with a history of acquiring European public companies.",
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "deal_id": "D024",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "JTC PLC",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "JTC.L",
+      "fit_score": 5,
+      "rationale": "High strategic fit as a provider of private client and institutional services; could integrate asset management for injury claimants.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Hg",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialists in tech-enabled professional services and regulatory-heavy legal support services with a strong track record in the UK market.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "IQ-EQ",
+      "buyer_type": "Strategic",
+      "country": "Luxembourg",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Global investor services firm with the scale to bolt on professional services for claimant settlements.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Charterhouse Capital Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Focus on high-quality European services businesses with strong recurring revenue characteristics and stable end-markets.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Sanne Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "SNN.L",
+      "fit_score": 5,
+      "rationale": "Expertise in complex fund administration and private client services aligns with managing compensation funds.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Deep experience in mid-market UK business and professional services, often backing management teams to scale niche service providers.",
+      "rank": 6
+    },
+    {
+      "llm_order": 5,
+      "name": "Lexitas",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Major legal support services provider looking for UK market entry and professional service expansion.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong presence in the mid-market and history of taking UK-listed companies private when valuations align with strategic niches.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Apex Group",
+      "buyer_type": "Strategic",
+      "country": "Bermuda",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Aggressive acquirer in the financial services space with strong infrastructure for asset management.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Triton Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Highly active in professional and financial services, focusing on companies with defensive characteristics and high barriers to entry.",
+      "rank": 10
+    },
+    {
+      "llm_order": 8,
+      "name": "Kainos Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "KNOS.L",
+      "fit_score": 3,
+      "rationale": "Strong presence in digital services for UK legal/public sector clients.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Livingbridge",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Proven track record in UK-based business services; well-positioned to drive add-on acquisitions for professional service platforms.",
+      "rank": 12
+    },
+    {
+      "llm_order": 9,
+      "name": "Equiniti Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialist in administration and technology-led services for financial institutions and claimants.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Mayfair Equity Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focuses on high-growth businesses and has deep expertise in the tech-enabled services sector in the UK.",
+      "rank": 14
+    },
+    {
+      "llm_order": 11,
+      "name": "RPV Legal Services",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Adjacent player in the legal support services market seeking to integrate cost consultancy.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "TA Associates",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "US-based firm with a dedicated London office looking for scalable niche financial services platforms in the UK.",
+      "rank": 16
+    },
+    {
+      "llm_order": 12,
+      "name": "Davies Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Leading specialist professional services and technology firm serving the insurance and legal markets.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Strong mid-market mandate, often targeting stable UK professional services firms with clear defensive moat characteristics.",
+      "rank": 18
+    },
+    {
+      "llm_order": 14,
+      "name": "RSM UK",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Audit and advisory firm looking to build out specialist expert witness and cost consultancy arms.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "HIG Capital",
+      "buyer_type": "PE",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Aggressive acquirer of mid-market service firms that can be optimized operationally; frequently looks at UK listed opportunities.",
+      "rank": 20
+    }
+  ]
+}

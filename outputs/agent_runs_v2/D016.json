@@ -1,0 +1,226 @@
+{
+  "deal_id": "D016",
+  "target_named_by_model": true,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Octopus Energy Group",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Leading market consolidator in domestic green energy supply with a strong focus on home technology and heat pump installation.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Arjun Infrastructure Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Specialist infrastructure investor with deep expertise in renewable energy and distributed energy assets which aligns perfectly with the target's generation and supply model.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Centrica plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "CNA.L",
+      "fit_score": 5,
+      "rationale": "Direct competitor looking to expand its green energy supply customer base and accelerate its home service capabilities.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Macquarie Asset Management",
+      "buyer_type": "PE",
+      "country": "Australia",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Global leader in energy transition infrastructure with a strong track record of consolidating UK utility-adjacent supply businesses and decarbonization platforms.",
+      "rank": 4
+    },
+    {
+      "llm_order": 4,
+      "name": "E.ON SE",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": true,
+      "ticker": "EOAN.DE",
+      "fit_score": 4,
+      "rationale": "Large utility player with an extensive UK presence and a stated focus on energy efficiency and residential renewable solutions.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "InfraCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "M&G's infrastructure arm has a specific focus on essential infrastructure and the energy transition, making the supply and installation business a strong core-plus candidate.",
+      "rank": 6
+    },
+    {
+      "llm_order": 5,
+      "name": "EDF Energy",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Significant UK supplier with heavy investment in renewable generation and energy service transitions for consumers.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Focus on software and tech-enabled services; they could view the energy supply and installation management platform as a scalable digital business model.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Iberdrola S.A.",
+      "buyer_type": "Strategic",
+      "country": "Spain",
+      "listed": true,
+      "ticker": "IBE.MC",
+      "fit_score": 4,
+      "rationale": "Parent of Scottish Power; highly acquisitive in the renewable retail space across European markets.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "Equistone Partners Europe",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Mid-market specialist with a successful history of supporting UK service businesses and scaling energy-transition related SMEs.",
+      "rank": 10
+    },
+    {
+      "llm_order": 9,
+      "name": "Drax Group plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "DRX.L",
+      "fit_score": 3,
+      "rationale": "Renewable generation giant seeking to expand its downstream footprint into direct-to-consumer supply and energy solutions.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "KKR & Co. Inc.",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global platform with massive dry powder dedicated to energy transition; target represents an attractive platform to anchor UK home energy services.",
+      "rank": 12
+    },
+    {
+      "llm_order": 11,
+      "name": "Shell plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SHEL.L",
+      "fit_score": 3,
+      "rationale": "Expanding its residential energy service offering and renewable supply business to balance its wider portfolio.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Livingbridge",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Highly active in the UK mid-market with a focus on sustainable services and tech-enabled operations that could optimize the heat pump installation arm.",
+      "rank": 14
+    },
+    {
+      "llm_order": 13,
+      "name": "Statkraft AS",
+      "buyer_type": "Strategic",
+      "country": "Norway",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "European green energy leader with significant capital to acquire downstream retail and service capabilities in the UK.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Antin Infrastructure Partners",
+      "buyer_type": "PE",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Expertise in the energy and environment sector; capable of taking a public UK entity private to integrate into a wider European green energy strategy.",
+      "rank": 16
+    },
+    {
+      "llm_order": 15,
+      "name": "SSE plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "SSE.L",
+      "fit_score": 3,
+      "rationale": "Strong focus on renewable energy development and increasing its exposure to energy services and residential solutions.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Strong mid-market presence and interest in companies facilitating the net-zero transition, particularly those with a residential consumer service component.",
+      "rank": 18
+    },
+    {
+      "llm_order": 17,
+      "name": "Engie SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "ENGI.PA",
+      "fit_score": 2,
+      "rationale": "Focus on decentralised energy and retail services; could use a UK platform to expand its consumer-facing business.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Bluefield Partners",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Renewable energy infrastructure specialists that could use the target as a retail platform for their existing renewable generation assets.",
+      "rank": 20
+    }
+  ]
+}

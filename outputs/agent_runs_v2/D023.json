@@ -1,0 +1,226 @@
+{
+  "deal_id": "D023",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Wise plc",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "WISE.L",
+      "fit_score": 5,
+      "rationale": "High strategic alignment in cross-border payments with potential to capture enterprise-grade FX risk management capabilities.",
+      "rank": 1
+    },
+    {
+      "llm_order": 1,
+      "name": "Hellman & Friedman",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Strong track record of taking high-growth financial technology and payments businesses private in Europe and the UK.",
+      "rank": 2
+    },
+    {
+      "llm_order": 2,
+      "name": "Euronext NV",
+      "buyer_type": "Strategic",
+      "country": "Netherlands",
+      "listed": true,
+      "ticker": "ENX.PA",
+      "fit_score": 5,
+      "rationale": "Seeking to diversify into ancillary financial services and fintech payment infrastructure beyond traditional exchange operations.",
+      "rank": 3
+    },
+    {
+      "llm_order": 2,
+      "name": "Cinven",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Deep experience in financial services and payments; excellent infrastructure to support cross-border expansion for the target.",
+      "rank": 4
+    },
+    {
+      "llm_order": 3,
+      "name": "Barclays PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "BARC.L",
+      "fit_score": 4,
+      "rationale": "Strong desire to bolster institutional digital payment offerings and cross-border capabilities for mid-market corporate clients.",
+      "rank": 5
+    },
+    {
+      "llm_order": 3,
+      "name": "HgCapital",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Specialist in B2B fintech and software, particularly businesses with predictable recurring revenue and strong market positioning.",
+      "rank": 6
+    },
+    {
+      "llm_order": 4,
+      "name": "Global Payments Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "GPN",
+      "fit_score": 4,
+      "rationale": "Looking to expand its international footprint and add specialized multi-currency treasury solutions to its suite.",
+      "rank": 7
+    },
+    {
+      "llm_order": 4,
+      "name": "Warburg Pincus",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Extensive history of investing in global fintech platforms and cross-border payment solutions, with high appetite for UK assets.",
+      "rank": 8
+    },
+    {
+      "llm_order": 6,
+      "name": "Worldline SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "WLN.PA",
+      "fit_score": 4,
+      "rationale": "Strategically motivated to enhance its B2B payment service offerings with sophisticated FX risk management tools.",
+      "rank": 9
+    },
+    {
+      "llm_order": 5,
+      "name": "General Atlantic",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Strong focus on growth-stage financial services firms with international reach and scalable, high-margin business models.",
+      "rank": 10
+    },
+    {
+      "llm_order": 8,
+      "name": "FIS Global",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "FIS",
+      "fit_score": 4,
+      "rationale": "Global leader in financial technology that would integrate target's FX accounts into its vast corporate treasury platform.",
+      "rank": 11
+    },
+    {
+      "llm_order": 6,
+      "name": "Permira",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "Deep sector expertise in financial services and proven ability to lead public-to-private transactions for UK-listed fintechs.",
+      "rank": 12
+    },
+    {
+      "llm_order": 10,
+      "name": "Fiserv, Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "FI",
+      "fit_score": 3,
+      "rationale": "Aggressive acquirer in the payments space looking for high-margin FX revenue streams for their corporate customers.",
+      "rank": 13
+    },
+    {
+      "llm_order": 7,
+      "name": "Bridgepoint Group",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Active mid-market player with a dedicated financial services team and experience in scaling UK-based B2B platforms.",
+      "rank": 14
+    },
+    {
+      "llm_order": 11,
+      "name": "Standard Chartered PLC",
+      "buyer_type": "Strategic",
+      "country": "United Kingdom",
+      "listed": true,
+      "ticker": "STAN.L",
+      "fit_score": 3,
+      "rationale": "Clear synergy potential in cross-border trade finance for emerging markets and institutional FX connectivity.",
+      "rank": 15
+    },
+    {
+      "llm_order": 8,
+      "name": "Advent International",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Global mandate with significant experience in payments and transaction services, often targeting platform-building opportunities.",
+      "rank": 16
+    },
+    {
+      "llm_order": 14,
+      "name": "Payoneer Global Inc.",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "PAYO",
+      "fit_score": 3,
+      "rationale": "Direct competitor looking to consolidate market share and scale its multi-currency account presence in Europe.",
+      "rank": 17
+    },
+    {
+      "llm_order": 9,
+      "name": "Montagu Private Equity",
+      "buyer_type": "PE",
+      "country": "United Kingdom",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Focus on high-quality service providers with strong recurring revenue profiles and clear international growth potential.",
+      "rank": 18
+    },
+    {
+      "llm_order": 16,
+      "name": "Fleetcor Technologies",
+      "buyer_type": "Strategic",
+      "country": "United States",
+      "listed": true,
+      "ticker": "FLT",
+      "fit_score": 3,
+      "rationale": "Specialized payment and corporate card provider that could leverage the target's FX capabilities for existing enterprise clients.",
+      "rank": 19
+    },
+    {
+      "llm_order": 10,
+      "name": "Blackstone",
+      "buyer_type": "PE",
+      "country": "United States",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Has the scale to lead a public-to-private transaction and deep interest in fintech assets that leverage interest income and high transaction volumes.",
+      "rank": 20
+    }
+  ]
+}

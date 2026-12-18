@@ -2,7 +2,9 @@
 
 For a listed buyer, as at the day before the deal was announced:
     market cap  = share price x shares outstanding
-    net debt    = total debt - cash          (latest annual balance sheet before that date)
+    net debt    = total debt - lease liabilities - cash   (latest annual balance sheet before that date)
+                  Leases are excluded because Yahoo's EBITDA for US-GAAP companies still deducts
+                  operating lease costs; counting the leases as debt as well would double-penalise.
     EBITDA      = latest annual EBITDA before that date
 All converted to GBP at that day's exchange rate.
 
@@ -71,7 +73,10 @@ def fetch_raw(ticker: str, asof: date) -> dict:
     """Pull and cache the buyer's figures in their own currencies (no judgement here)."""
     path = CACHE_DIR / f"{ticker.replace('/', '_')}_{asof.isoformat()}.json"
     if path.exists():
-        return json.loads(path.read_text())
+        cached = json.loads(path.read_text())
+        if not cached.get("found") or "lease_debt" in cached:
+            return cached
+        # older cache entry without lease data -> fetch again
 
     import yfinance as yf
 
@@ -104,6 +109,7 @@ def fetch_raw(ticker: str, asof: date) -> dict:
         out["fin_currency"] = info.get("financialCurrency") or cur
 
         out["total_debt"], out["bs_date"] = _latest_before(t.balance_sheet, ["Total Debt"], asof)
+        out["lease_debt"], _ = _latest_before(t.balance_sheet, ["Capital Lease Obligations"], asof)
         out["cash"], _ = _latest_before(
             t.balance_sheet, ["Cash Cash Equivalents And Short Term Investments", "Cash And Cash Equivalents"], asof)
         out["ebitda"], out["is_date"] = _latest_before(t.income_stmt, ["EBITDA", "Normalized EBITDA"], asof)
@@ -126,7 +132,8 @@ def to_gbp(raw: dict) -> dict:
         mcap = round(raw["price"] * raw["shares"] * raw["fx_price"] / 1e6, 1)
     net_debt = None
     if raw.get("total_debt") is not None or raw.get("cash") is not None:
-        net_debt = m((raw.get("total_debt") or 0) - (raw.get("cash") or 0), raw.get("fx_fin"))
+        debt = (raw.get("total_debt") or 0) - (raw.get("lease_debt") or 0)
+        net_debt = m(debt - (raw.get("cash") or 0), raw.get("fx_fin"))
     return {"market_cap_gbp_m": mcap, "net_debt_gbp_m": net_debt,
             "ebitda_gbp_m": m(raw.get("ebitda"), raw.get("fx_fin"))}
 

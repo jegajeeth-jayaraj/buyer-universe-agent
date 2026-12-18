@@ -7,6 +7,12 @@ Usage (from the repo root, with the venv active; run src/profile.py first):
     python src/agent.py D014 D019 D021          # run on chosen deals
     python src/agent.py D014 --reveal           # also show where the real buyer ranked (for hand checks)
     python src/agent.py --all                   # every deal (Week 5 backtest)
+    python src/agent.py D014 --v2 --reveal      # v2: adds a dedicated PE-buyer call (see below)
+
+v2 (the one Week 5 improvement): v1 ranked PE firms low, because "strategic fit"
+favours trade buyers. v2 keeps v1's strategic buyers, makes a SECOND call that asks
+only for PE firms, then interleaves the two lists (strategic 1, PE 1, strategic 2,
+PE 2, ...) so both buyer types get equal weight, capped at 20 like v1.
 
 Every response is cached in data/cache/agent/<model>/<prompt version>/, so a
 re-run costs nothing. Change PROMPT_VERSION whenever you edit the prompt, so old
@@ -66,6 +72,21 @@ Rules:
 - Order the list from most to least likely buyer."""
 
 
+PE_VERSION = "v2-pe"
+N_PE = 10
+
+PE_SYSTEM = f"""You are a private equity coverage banker building the financial-sponsor part of a buyer universe for a sell-side mandate.
+
+Rules:
+- Use ONLY the target profile you are given. Do not try to identify the target company, and do not use any knowledge of what actually happened to it.
+- Suggest exactly {N_PE} private equity firms that existed and were active at the time of the profile's financial year and could plausibly acquire this business.
+- Consider: funds that own a platform company in this sector (add-on acquisitions), UK and European mid-market funds that do deals of this size, and international funds (including US) that take UK-listed companies private.
+- Each firm must be a real organisation; use its usual full name. Set buyer_type to "PE", listed to false and ticker to null.
+- Do not state any financial figures (no fund sizes or deal values).
+- fit_score is your judgment from 1 (weak) to 5 (very strong) of how likely this firm is to bid.
+- Order the list from most to least likely."""
+
+
 def build_prompt(profile: dict) -> str:
     return f"{profile['prompt_text']}\n\nReturn the {N_BUYERS} most likely acquirers as JSON."
 
@@ -109,6 +130,63 @@ def ask_agent(client, model: str, profile: dict) -> dict:
     path.write_text(json.dumps(record, indent=2, ensure_ascii=False))
     time.sleep(SECONDS_BETWEEN_CALLS)
     return record
+
+
+def ask_pe(client, model: str, profile: dict) -> dict:
+    """The v2 PE-only call, cached separately from v1."""
+    path = CACHE_DIR / model.replace("/", "_") / PE_VERSION / f"{profile['deal_id']}.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    from google.genai import types
+    prompt = f"{profile['prompt_text']}\n\nReturn the {N_PE} most likely private equity acquirers as JSON."
+    config = types.GenerateContentConfig(system_instruction=PE_SYSTEM, response_mime_type="application/json",
+                                         response_schema=BuyerList)
+    for attempt in range(5):
+        try:
+            resp = client.models.generate_content(model=model, contents=prompt, config=config)
+            break
+        except Exception as e:
+            code = getattr(e, "code", None)
+            if (code is None or code == 429 or (isinstance(code, int) and code >= 500)) and attempt < 4:
+                time.sleep(30 * (attempt + 1))
+                continue
+            raise
+    record = {"deal_id": profile["deal_id"], "model": model, "prompt_version": PE_VERSION,
+              "system": PE_SYSTEM, "prompt": prompt, "raw": resp.text,
+              "asked_at": time.strftime("%Y-%m-%d %H:%M:%S")}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(record, indent=2, ensure_ascii=False))
+    time.sleep(SECONDS_BETWEEN_CALLS)
+    return record
+
+
+def combine_v2(v1_rows: list[dict], pe_rows: list[dict]) -> list[dict]:
+    """Interleave v1's strategic buyers with PE buyers (PE call first, then v1's own PE picks)."""
+    strategic = [r for r in v1_rows if r["buyer_type"] == "Strategic"]
+    pe, seen = [], set()
+    for r in [dict(x, buyer_type="PE", listed=False, ticker=None) for x in pe_rows] + \
+             [r for r in v1_rows if r["buyer_type"] == "PE"]:
+        key = core_name(r["name"])
+        if key not in seen:
+            seen.add(key)
+            pe.append(r)
+    out, i = [], 0
+    while len(out) < N_BUYERS and (i < len(strategic) or i < len(pe)):
+        for lst in (strategic, pe):
+            if i < len(lst) and len(out) < N_BUYERS:
+                out.append(dict(lst[i]))
+        i += 1
+    for rank, r in enumerate(out, start=1):
+        r["rank"] = rank
+    return out
+
+
+def run_deal(client, model: str, profile: dict, target_name: str, v2: bool) -> tuple[list[dict], bool]:
+    rows, named = clean(ask_agent(client, model, profile), target_name)
+    if v2:
+        pe_rows, named_pe = clean(ask_pe(client, model, profile), target_name)
+        rows, named = combine_v2(rows, pe_rows), named or named_pe
+    return rows, named
 
 
 # ---------- cleaning and ranking the answer (all in code) ----------
@@ -161,6 +239,7 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--reveal", action="store_true", help="show the real buyer's rank (never sent to the model)")
     ap.add_argument("--model", default=os.getenv("GEMINI_MODEL", DEFAULT_MODEL))
+    ap.add_argument("--v2", action="store_true", help="add the dedicated PE-buyer call")
     args = ap.parse_args()
 
     if not PROFILES.exists():
@@ -184,9 +263,11 @@ def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     summary = []
     for deal_id in ids:
-        rows, target_named = clean(ask_agent(client, args.model, profiles[deal_id]),
-                                   truth.loc[deal_id, "target_name"])
-        (OUT_DIR / f"{deal_id}.json").write_text(json.dumps(
+        rows, target_named = run_deal(client, args.model, profiles[deal_id],
+                                      truth.loc[deal_id, "target_name"], args.v2)
+        out_dir = OUT_DIR.parent / ("agent_runs_v2" if args.v2 else "agent_runs")
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / f"{deal_id}.json").write_text(json.dumps(
             {"deal_id": deal_id, "target_named_by_model": target_named, "buyers": rows},
             indent=2, ensure_ascii=False))
 

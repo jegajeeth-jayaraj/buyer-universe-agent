@@ -1,0 +1,226 @@
+{
+  "deal_id": "D017",
+  "target_named_by_model": false,
+  "buyers": [
+    {
+      "llm_order": 1,
+      "name": "Mears Group PLC",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "MER.L",
+      "fit_score": 5,
+      "rationale": "Leading provider of housing services to the public sector; high synergy potential through footprint consolidation.",
+      "rank": 1
+    },
+    {
+      "llm_order": 2,
+      "name": "Equans",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 5,
+      "rationale": "Major player in UK facilities management and social housing decarbonisation/maintenance services.",
+      "rank": 2
+    },
+    {
+      "llm_order": 3,
+      "name": "Morgan Sindall Group PLC",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "MGNS.L",
+      "fit_score": 4,
+      "rationale": "Through their Baker Hicks and Property Services divisions, they have extensive exposure to social housing frameworks.",
+      "rank": 3
+    },
+    {
+      "llm_order": 4,
+      "name": "Wates Group",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 4,
+      "rationale": "A large-scale construction and maintenance partner for local authorities and housing associations.",
+      "rank": 4
+    },
+    {
+      "llm_order": 5,
+      "name": "Bellway PLC",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "BWY.L",
+      "fit_score": 4,
+      "rationale": "Potential to integrate property services to manage their growing housing association partnership portfolio.",
+      "rank": 5
+    },
+    {
+      "llm_order": 6,
+      "name": "VINCI SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "DG.PA",
+      "fit_score": 4,
+      "rationale": "Parent of FM subsidiaries like VINCI Facilities which actively bid on social housing maintenance contracts.",
+      "rank": 6
+    },
+    {
+      "llm_order": 7,
+      "name": "Mitie Group PLC",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "MTO.L",
+      "fit_score": 4,
+      "rationale": "Significant player in UK critical infrastructure and property maintenance services.",
+      "rank": 7
+    },
+    {
+      "llm_order": 8,
+      "name": "Apleona Group",
+      "buyer_type": "Strategic",
+      "country": "Germany",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Actively expanding their UK footprint in the facilities management and technical maintenance space.",
+      "rank": 8
+    },
+    {
+      "llm_order": 9,
+      "name": "Bridgepoint Group PLC",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": true,
+      "ticker": "BPT.L",
+      "fit_score": 3,
+      "rationale": "Have a history of backing mid-market services companies with recurring revenue models.",
+      "rank": 9
+    },
+    {
+      "llm_order": 10,
+      "name": "Inflexion Private Equity",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Strong track record of scaling UK mid-market business services firms via add-on acquisitions.",
+      "rank": 10
+    },
+    {
+      "llm_order": 11,
+      "name": "LDC",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Specialises in supporting mid-market businesses to grow through buy-and-build strategies in sectors like property services.",
+      "rank": 11
+    },
+    {
+      "llm_order": 12,
+      "name": "Lovell Partnerships",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 3,
+      "rationale": "Highly specialised in social housing regeneration and maintenance; strong strategic overlap.",
+      "rank": 12
+    },
+    {
+      "llm_order": 13,
+      "name": "Balfour Beatty PLC",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": true,
+      "ticker": "BBY.L",
+      "fit_score": 3,
+      "rationale": "Strong presence in public sector framework agreements; could expand the maintenance scope.",
+      "rank": 13
+    },
+    {
+      "llm_order": 14,
+      "name": "Bregal Capital",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Active investor in UK mid-market services companies looking for consolidation opportunities.",
+      "rank": 14
+    },
+    {
+      "llm_order": 15,
+      "name": "CBRE Group Inc",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": true,
+      "ticker": "CBRE",
+      "fit_score": 2,
+      "rationale": "Global real estate leader that could use this acquisition to deepen their social housing maintenance footprint in the UK.",
+      "rank": 15
+    },
+    {
+      "llm_order": 16,
+      "name": "Sullivan Street Partners",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Niche private equity firm focused on operational improvements in UK SME service providers.",
+      "rank": 16
+    },
+    {
+      "llm_order": 17,
+      "name": "Engie SA",
+      "buyer_type": "Strategic",
+      "country": "France",
+      "listed": true,
+      "ticker": "ENGI.PA",
+      "fit_score": 2,
+      "rationale": "Long-term interest in UK social housing decarbonisation projects and associated maintenance.",
+      "rank": 17
+    },
+    {
+      "llm_order": 18,
+      "name": "Interserve",
+      "buyer_type": "Strategic",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 2,
+      "rationale": "Refocused business entities from the legacy group maintain significant public sector service capabilities.",
+      "rank": 18
+    },
+    {
+      "llm_order": 19,
+      "name": "G4S (Allied Universal)",
+      "buyer_type": "Strategic",
+      "country": "USA",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 1,
+      "rationale": "Significant provider of support services to public bodies in the UK.",
+      "rank": 19
+    },
+    {
+      "llm_order": 20,
+      "name": "PwC",
+      "buyer_type": "PE",
+      "country": "UK",
+      "listed": false,
+      "ticker": null,
+      "fit_score": 1,
+      "rationale": "As a proxy for fund-backed consolidation in this space; investment vehicles managed by PE-backed platforms.",
+      "rank": 20
+    }
+  ]
+}
